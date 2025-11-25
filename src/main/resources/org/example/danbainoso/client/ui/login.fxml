@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.danbainoso.client.ui.LoginController"
+      alignment="CENTER"
+      spacing="20"
+      style="-fx-background-color: #f5f5f5;">
+
+    <padding>
+        <Insets top="50" right="50" bottom="50" left="50"/>
+    </padding>
+
+    <!-- Logo/Title -->
+    <VBox alignment="CENTER" spacing="10">
+        <Label text="DanBaiNoSo Chat" styleClass="title">
+            <font>
+                <Font name="System Bold" size="32"/>
+            </font>
+        </Label>
+        <Label text="Connect with friends and family" style="-fx-text-fill: #666;">
+            <font>
+                <Font size="14"/>
+            </font>
+        </Label>
+    </VBox>
+
+    <!-- Login Form -->
+    <VBox spacing="15" style="-fx-background-color: white; -fx-background-radius: 10; -fx-padding: 30;">
+        <effect>
+            <javafx.scene.effect.DropShadow color="#00000020" radius="10"/>
+        </effect>
+
+        <!-- Status Label -->
+        <Label fx:id="statusLabel" style="-fx-text-fill: red; -fx-font-weight: bold;" visible="false"/>
+
+        <!-- Username Field -->
+        <VBox spacing="5">
+            <Label text="Username:">
+                <font>
+                    <Font name="System Bold" size="13"/>
+                </font>
+            </Label>
+            <TextField fx:id="usernameField" promptText="Enter your username"
+                       style="-fx-font-size: 14; -fx-padding: 10;"/>
+        </VBox>
+
+        <!-- Password Field -->
+        <VBox spacing="5">
+            <Label text="Password:">
+                <font>
+                    <Font name="System Bold" size="13"/>
+                </font>
+            </Label>
+            <PasswordField fx:id="passwordField" promptText="Enter your password"
+                           style="-fx-font-size: 14; -fx-padding: 10;"/>
+        </VBox>
+
+        <!-- Buttons -->
+        <HBox spacing="10" alignment="CENTER">
+            <Button fx:id="loginButton" text="Login" onAction="#handleLogin"
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold; -fx-padding: 10 30;">
+                <cursor>
+                    <javafx.scene.Cursor fx:constant="HAND"/>
+                </cursor>
+            </Button>
+
+            <Button fx:id="registerButton" text="Register" onAction="#handleRegister"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 14; -fx-font-weight: bold; -fx-padding: 10 30;">
+                <cursor>
+                    <javafx.scene.Cursor fx:constant="HAND"/>
+                </cursor>
+            </Button>
+        </HBox>
+
+        <!-- Connection Status -->
+        <HBox spacing="5" alignment="CENTER">
+            <Label fx:id="connectionStatusLabel" text="●" style="-fx-text-fill: red; -fx-font-size: 16;"/>
+            <Label fx:id="connectionTextLabel" text="Disconnected" style="-fx-text-fill: #666;"/>
+        </HBox>
+    </VBox>
+
+    <VBox.margin>
+        <Insets top="20"/>
+    </VBox.margin>
+</VBox>

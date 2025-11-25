@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.danbainoso.client.ui.ChatController"
+            style="-fx-background-color: #f5f5f5;">
+
+    <!-- Top Bar -->
+    <top>
+        <HBox style="-fx-background-color: #2196F3; -fx-padding: 15;">
+            <VBox>
+                <Label fx:id="currentUserLabel" text="Welcome!" style="-fx-text-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+                <Label fx:id="statusLabel" text="Online" style="-fx-text-fill: #E3F2FD; -fx-font-size: 12;"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <HBox spacing="10" alignment="CENTER_RIGHT">
+                <Button text="👥 Groups" onAction="#handleGroups"
+                        style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                    <cursor>
+                        <javafx.scene.Cursor fx:constant="HAND"/>
+                    </cursor>
+                </Button>
+
+                <Button fx:id="refreshButton" text="🔄 Refresh" onAction="#handleRefresh"
+                        style="-fx-background-color: white; -fx-text-fill: #2196F3; -fx-font-weight: bold; -fx-padding: 8 15;">
+                    <cursor>
+                        <javafx.scene.Cursor fx:constant="HAND"/>
+                    </cursor>
+                </Button>
+
+                <Button fx:id="logoutButton" text="Logout" onAction="#handleLogout"
+                        style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                    <cursor>
+                        <javafx.scene.Cursor fx:constant="HAND"/>
+                    </cursor>
+                </Button>
+            </HBox>
+        </HBox>
+    </top>
+
+    <!-- Main Content -->
+    <center>
+        <SplitPane dividerPositions="0.3">
+
+            <!-- Left Panel: User List -->
+            <VBox style="-fx-background-color: white;">
+                <VBox style="-fx-padding: 15; -fx-background-color: #f9f9f9;">
+                    <Label text="Contacts" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+                    <TextField fx:id="searchField" promptText="Search users..."
+                               style="-fx-margin-top: 10;"/>
+                </VBox>
+
+                <VBox.margin>
+                    <Insets bottom="0"/>
+                </VBox.margin>
+
+                <ListView fx:id="userListView" VBox.vgrow="ALWAYS"
+                          style="-fx-background-color: white;"/>
+            </VBox>
+
+            <!-- Right Panel: Chat Area -->
+            <VBox style="-fx-background-color: white;">
+
+                <!-- Chat Header -->
+                <HBox style="-fx-padding: 15; -fx-background-color: #f9f9f9; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 1 0;">
+                    <VBox spacing="3">
+                        <Label fx:id="chatWithLabel" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+                        <Label fx:id="chatStatusLabel" style="-fx-text-fill: #666; -fx-font-size: 12;"/>
+
+                        <!-- Typing Indicator -->
+                        <Label fx:id="typingStatusLabel" text="is typing..."
+                               style="-fx-text-fill: #1976D2; -fx-font-size: 11; -fx-font-style: italic;"
+                               visible="false"/>
+                    </VBox>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Button fx:id="videoCallButton" text="📹 Video Call"
+                            onAction="#handleVideoCall"
+                            disable="true"
+                            style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                        <cursor>
+                            <javafx.scene.Cursor fx:constant="HAND"/>
+                        </cursor>
+                    </Button>
+                </HBox>
+
+                <!-- Message Display Area -->
+                <ScrollPane fx:id="messageScrollPane" VBox.vgrow="ALWAYS"
+                            fitToWidth="true"
+                            style="-fx-background-color: white;">
+                    <VBox fx:id="messageContainer" spacing="10"
+                          style="-fx-padding: 15; -fx-background-color: white;"/>
+                </ScrollPane>
+
+                <!-- Message Input Area -->
+                <HBox spacing="10" style="-fx-padding: 15; -fx-background-color: #f9f9f9; -fx-border-color: #e0e0e0; -fx-border-width: 1 0 0 0;">
+                    <TextArea fx:id="messageInput" promptText="Type a message... (Right-click messages for reactions)"
+                              wrapText="true"
+                              prefRowCount="2"
+                              HBox.hgrow="ALWAYS"
+                              style="-fx-font-size: 13;"/>
+
+                    <VBox spacing="5" alignment="CENTER">
+                        <Button fx:id="sendButton" text="Send"
+                                onAction="#handleSendMessage"
+                                disable="true"
+                                prefWidth="80"
+                                style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14;">
+                            <cursor>
+                                <javafx.scene.Cursor fx:constant="HAND"/>
+                            </cursor>
+                        </Button>
+
+                        <Button fx:id="fileButton" text="📎 File"
+                                onAction="#handleSendFile"
+                                disable="true"
+                                prefWidth="80"
+                                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 12;">
+                            <cursor>
+                                <javafx.scene.Cursor fx:constant="HAND"/>
+                            </cursor>
+                        </Button>
+                    </VBox>
+                </HBox>
+            </VBox>
+        </SplitPane>
+    </center>
+
+    <!-- Bottom Status Bar -->
+    <bottom>
+        <HBox style="-fx-background-color: #e0e0e0; -fx-padding: 8;">
+            <Label fx:id="bottomStatusLabel" text="Ready" style="-fx-text-fill: #666; -fx-font-size: 11;"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label fx:id="unreadCountLabel" text="0 unread messages"
+                   style="-fx-text-fill: #666; -fx-font-size: 11;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

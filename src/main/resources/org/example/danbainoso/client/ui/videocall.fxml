@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.danbainoso.client.ui.VideoCallController"
+            prefHeight="700" prefWidth="900"
+            style="-fx-background-color: #000000;">
+
+    <!-- Remote Video (Main) -->
+    <center>
+        <StackPane style="-fx-background-color: #1a1a1a;">
+            <ImageView fx:id="remoteVideoView"
+                       preserveRatio="true"
+                       fitWidth="900"
+                       fitHeight="580"/>
+
+            <!-- Local Video (Picture-in-Picture) -->
+            <StackPane alignment="BOTTOM_RIGHT" StackPane.alignment="BOTTOM_RIGHT">
+                <StackPane.margin>
+                    <Insets bottom="120" right="20"/>
+                </StackPane.margin>
+
+                <ImageView fx:id="localVideoView"
+                           preserveRatio="true"
+                           fitWidth="200"
+                           fitHeight="150"
+                           style="-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.7), 10, 0, 0, 0); -fx-border-color: white; -fx-border-width: 2;"/>
+            </StackPane>
+
+            <!-- Call Info Overlay -->
+            <VBox alignment="TOP_CENTER" spacing="10" StackPane.alignment="TOP_CENTER">
+                <StackPane.margin>
+                    <Insets top="20"/>
+                </StackPane.margin>
+
+                <Label fx:id="remoteUserLabel" text="Connecting..."
+                       style="-fx-text-fill: white; -fx-font-size: 24; -fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 5, 0, 0, 0);"/>
+
+                <Label fx:id="callDurationLabel" text="00:00"
+                       style="-fx-text-fill: white; -fx-font-size: 18; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 5, 0, 0, 0);"/>
+
+                <Label fx:id="callStatusLabel" text="Calling..."
+                       style="-fx-text-fill: #4CAF50; -fx-font-size: 16; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 5, 0, 0, 0);"/>
+            </VBox>
+        </StackPane>
+    </center>
+
+    <!-- Bottom Controls - FIXED -->
+    <bottom>
+        <VBox style="-fx-background-color: #1e1e1e; -fx-border-color: #333333; -fx-border-width: 2 0 0 0;">
+            <HBox alignment="CENTER" spacing="30" style="-fx-padding: 20;">
+
+                <!-- Mute Button -->
+                <VBox alignment="CENTER" spacing="8">
+                    <Button fx:id="muteButton" text="MIC" onAction="#handleMute"
+                            style="-fx-background-color: #424242; -fx-text-fill: white; -fx-font-size: 13; -fx-font-weight: bold; -fx-pref-width: 80; -fx-pref-height: 80; -fx-background-radius: 40; -fx-cursor: hand; -fx-border-color: #666; -fx-border-width: 2; -fx-border-radius: 40;">
+                    </Button>
+                    <Label text="Mute" style="-fx-text-fill: #cccccc; -fx-font-size: 12;"/>
+                </VBox>
+
+                <!-- Camera Toggle -->
+                <VBox alignment="CENTER" spacing="8">
+                    <Button fx:id="cameraButton" text="CAM" onAction="#handleCamera"
+                            style="-fx-background-color: #424242; -fx-text-fill: white; -fx-font-size: 13; -fx-font-weight: bold; -fx-pref-width: 80; -fx-pref-height: 80; -fx-background-radius: 40; -fx-cursor: hand; -fx-border-color: #666; -fx-border-width: 2; -fx-border-radius: 40;">
+                    </Button>
+                    <Label text="Camera" style="-fx-text-fill: #cccccc; -fx-font-size: 12;"/>
+                </VBox>
+
+                <!-- End Call Button -->
+                <VBox alignment="CENTER" spacing="8">
+                    <Button fx:id="endCallButton" text="END" onAction="#handleEndCall"
+                            style="-fx-background-color: #d32f2f; -fx-text-fill: white; -fx-font-size: 13; -fx-font-weight: bold; -fx-pref-width: 80; -fx-pref-height: 80; -fx-background-radius: 40; -fx-cursor: hand; -fx-border-color: #b71c1c; -fx-border-width: 2; -fx-border-radius: 40;">
+                    </Button>
+                    <Label text="End Call" style="-fx-text-fill: #ff5252; -fx-font-size: 12;"/>
+                </VBox>
+
+                <!-- Settings Button -->
+                <VBox alignment="CENTER" spacing="8">
+                    <Button text="SET" onAction="#handleSettings"
+                            style="-fx-background-color: #424242; -fx-text-fill: white; -fx-font-size: 13; -fx-font-weight: bold; -fx-pref-width: 80; -fx-pref-height: 80; -fx-background-radius: 40; -fx-cursor: hand; -fx-border-color: #666; -fx-border-width: 2; -fx-border-radius: 40;">
+                    </Button>
+                    <Label text="Settings" style="-fx-text-fill: #cccccc; -fx-font-size: 12;"/>
+                </VBox>
+
+            </HBox>
+        </VBox>
+    </bottom>
+
+</BorderPane>

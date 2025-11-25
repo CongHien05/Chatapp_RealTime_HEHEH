@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.danbainoso.client.ui.GroupController"
+            style="-fx-background-color: #f5f5f5;">
+
+    <!-- Top Bar -->
+    <top>
+        <HBox style="-fx-background-color: #4CAF50; -fx-padding: 15;">
+            <VBox>
+                <Label text="Group Chats" style="-fx-text-fill: white; -fx-font-size: 18; -fx-font-weight: bold;"/>
+                <Label fx:id="groupCountLabel" text="0 groups" style="-fx-text-fill: #E8F5E9; -fx-font-size: 12;"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+
+            <HBox spacing="10" alignment="CENTER_RIGHT">
+                <Button fx:id="createGroupButton" text="➕ New Group" onAction="#handleCreateGroup"
+                        style="-fx-background-color: white; -fx-text-fill: #4CAF50; -fx-font-weight: bold; -fx-padding: 8 15;">
+                    <cursor>
+                        <javafx.scene.Cursor fx:constant="HAND"/>
+                    </cursor>
+                </Button>
+
+                <Button text="🔄 Refresh" onAction="#handleRefresh"
+                        style="-fx-background-color: white; -fx-text-fill: #4CAF50; -fx-font-weight: bold; -fx-padding: 8 15;">
+                    <cursor>
+                        <javafx.scene.Cursor fx:constant="HAND"/>
+                    </cursor>
+                </Button>
+
+                <Button text="← Back" onAction="#handleBack"
+                        style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                    <cursor>
+                        <javafx.scene.Cursor fx:constant="HAND"/>
+                    </cursor>
+                </Button>
+            </HBox>
+        </HBox>
+    </top>
+
+    <!-- Main Content -->
+    <center>
+        <SplitPane dividerPositions="0.3">
+
+            <!-- Left Panel: Group List -->
+            <VBox style="-fx-background-color: white;">
+                <VBox style="-fx-padding: 15; -fx-background-color: #f9f9f9;">
+                    <Label text="Your Groups" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+                    <TextField fx:id="searchField" promptText="Search groups..."
+                               style="-fx-margin-top: 10;"/>
+                </VBox>
+
+                <ListView fx:id="groupListView" VBox.vgrow="ALWAYS"
+                          style="-fx-background-color: white;"/>
+            </VBox>
+
+            <!-- Right Panel: Group Chat Area -->
+            <VBox style="-fx-background-color: white;">
+
+                <!-- Group Header -->
+                <HBox style="-fx-padding: 15; -fx-background-color: #f9f9f9; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 1 0;">
+                    <VBox>
+                        <Label fx:id="groupNameLabel" text="Select a group"
+                               style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+                        <Label fx:id="memberCountLabel" text=""
+                               style="-fx-text-fill: #666; -fx-font-size: 12;"/>
+                    </VBox>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <HBox spacing="10" alignment="CENTER_RIGHT">
+                        <Button fx:id="addMemberButton" text="➕ Add Member"
+                                onAction="#handleAddMember"
+                                disable="true" visible="false" managed="false"
+                                style="-fx-background-color: #0288D1; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                            <cursor>
+                                <javafx.scene.Cursor fx:constant="HAND"/>
+                            </cursor>
+                        </Button>
+
+                        <Button fx:id="updateGroupButton" text="⚙️ Settings"
+                                onAction="#handleUpdateGroupName"
+                                disable="true" visible="false" managed="false"
+                                style="-fx-background-color: #FFA000; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                            <cursor>
+                                <javafx.scene.Cursor fx:constant="HAND"/>
+                            </cursor>
+                        </Button>
+
+                        <Button fx:id="manageMembersButton" text="👥 Members"
+                                onAction="#handleManageMembers"
+                                disable="true"
+                                style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                            <cursor>
+                                <javafx.scene.Cursor fx:constant="HAND"/>
+                            </cursor>
+                        </Button>
+
+                        <Button fx:id="deleteGroupButton" text="🗑️ Delete"
+                                onAction="#handleDeleteGroup"
+                                disable="true" visible="false" managed="false"
+                                style="-fx-background-color: #D32F2F; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                            <cursor>
+                                <javafx.scene.Cursor fx:constant="HAND"/>
+                            </cursor>
+                        </Button>
+
+                        <Button fx:id="leaveGroupButton" text="🚪 Leave"
+                                onAction="#handleLeaveGroup"
+                                disable="true"
+                                style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 15;">
+                            <cursor>
+                                <javafx.scene.Cursor fx:constant="HAND"/>
+                            </cursor>
+                        </Button>
+                    </HBox>
+                </HBox>
+
+                <!-- Message Display Area -->
+                <ScrollPane fx:id="messageScrollPane" VBox.vgrow="ALWAYS"
+                            fitToWidth="true"
+                            style="-fx-background-color: white;">
+                    <VBox fx:id="messageContainer" spacing="10"
+                          style="-fx-padding: 15; -fx-background-color: white;"/>
+                </ScrollPane>
+
+                <!-- Message Input Area -->
+                <HBox spacing="10" style="-fx-padding: 15; -fx-background-color: #f9f9f9; -fx-border-color: #e0e0e0; -fx-border-width: 1 0 0 0;">
+                    <TextArea fx:id="messageInput" promptText="Type a message to the group..."
+                              wrapText="true"
+                              prefRowCount="2"
+                              HBox.hgrow="ALWAYS"
+                              style="-fx-font-size: 13;"/>
+
+                    <Button fx:id="sendButton" text="Send"
+                            onAction="#handleSendMessage"
+                            disable="true"
+                            prefWidth="80"
+                            prefHeight="60"
+                            style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14;">
+                        <cursor>
+                            <javafx.scene.Cursor fx:constant="HAND"/>
+                        </cursor>
+                    </Button>
+                </HBox>
+            </VBox>
+        </SplitPane>
+    </center>
+
+    <!-- Bottom Status Bar -->
+    <bottom>
+        <HBox style="-fx-background-color: #e0e0e0; -fx-padding: 8;">
+            <Label fx:id="statusLabel" text="Ready" style="-fx-text-fill: #666; -fx-font-size: 11;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
