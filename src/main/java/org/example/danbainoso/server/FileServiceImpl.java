@@ -22,7 +22,7 @@ import java.util.List;
 import java.util.Map;
 
 public class FileServiceImpl extends UnicastRemoteObject implements FileService {
-
+   //test de up len
     private static final int CHUNK_SIZE = 1024 * 1024; // 1MB chunks
     private static final String UPLOAD_DIR = "uploads/";
 
