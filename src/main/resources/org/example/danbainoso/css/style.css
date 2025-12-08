@@ -1,0 +1,459 @@
+/* =============================================================================
+   GLOBAL SETTINGS & VARIABLES
+   ============================================================================= */
+* {
+    -fx-primary: #0084FF;   /* Messenger Blue */
+    -fx-gray-bg: #F0F2F5;   /* Nền xám nhạt */
+    -fx-text-main: #050505; /* Đen đậm */
+    -fx-text-sub: #65676B;  /* Xám chữ phụ */
+    -fx-focus-color: transparent; /* Xóa viền xanh mặc định của JavaFX */
+    -fx-faint-focus-color: transparent;
+}
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif; /* Font chuẩn Windows/Web */
+    -fx-background-color: white;
+}
+
+/* =============================================================================
+   SCROLL BARS (Làm đẹp thanh cuộn)
+   ============================================================================= */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Ẩn thanh cuộn khi không cần thiết hoặc làm mỏng nó */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8; /* Thanh cuộn mỏng */
+}
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-pref-height: 8;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #BCC0C4; /* Màu thanh cuộn giống Facebook */
+    -fx-background-radius: 4;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: #7f8185;
+}
+
+/* =============================================================================
+   LAYOUT STRUCTURE (SplitPane, Sidebar)
+   ============================================================================= */
+/* Xóa đường kẻ chia cắt của SplitPane */
+.messenger-split-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+.messenger-split-pane > .split-pane-divider {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.sidebar-container {
+    -fx-background-color: white;
+    -fx-border-color: #e5e5e5;
+    -fx-border-width: 0 1 0 0; /* Chỉ kẻ đường biên bên phải */
+}
+
+.sidebar-header {
+    -fx-padding: 12 15;
+    -fx-background-color: white;
+}
+
+.sidebar-header .label {
+    -fx-text-fill: -fx-text-main;
+}
+
+/* =============================================================================
+   CONTROLS: BUTTONS & INPUTS
+   ============================================================================= */
+/* Thanh tìm kiếm */
+.search-bar {
+    -fx-background-color: -fx-gray-bg;
+    -fx-background-radius: 20;
+    -fx-border-width: 0;
+    -fx-padding: 9 15;
+    -fx-font-size: 13px;
+    -fx-prompt-text-fill: -fx-text-sub;
+}
+
+.search-bar:focused {
+    -fx-background-color: white;
+    -fx-border-color: -fx-primary;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,132,255,0.15), 4, 0, 0, 0);
+}
+
+/* Nút dạng viên thuốc (Friends, All, Requests) */
+.pill-button {
+    -fx-background-color: #E4E6EB;
+    -fx-text-fill: #050505;
+    -fx-background-radius: 18;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-border-width: 0;
+    -fx-padding: 8 16;
+}
+
+.pill-button > .text {
+    -fx-text-overrun: clip;
+}
+
+.pill-button:hover {
+    -fx-background-color: #D8DADF;
+}
+
+.pill-button:selected {
+    -fx-background-color: #E7F3FF; /* Xanh nhạt */
+    -fx-text-fill: -fx-primary;
+}
+
+/* Nút icon tròn xám (Logout, Settings, Friend Requests) */
+.icon-button-gray {
+    -fx-background-color: #E4E6EB;
+    -fx-background-radius: 50%;
+    -fx-min-width: 36px;
+    -fx-pref-width: 36px;
+    -fx-max-width: 36px;
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+    -fx-max-height: 36px;
+    -fx-cursor: hand;
+    -fx-font-size: 16px;
+    -fx-text-fill: #65676B;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+.icon-button-gray > .text {
+    -fx-text-overrun: clip;
+}
+
+.icon-button-gray:hover {
+    -fx-background-color: #D8DADF;
+}
+
+.icon-button-gray:pressed {
+    -fx-background-color: #CED0D4;
+}
+
+/* =============================================================================
+   TAB PANE (Clean Modern Tabs)
+   ============================================================================= */
+.minimal-tab-pane {
+    -fx-background-color: white;
+}
+
+.minimal-tab-pane .tab-header-area {
+    -fx-padding: 10 15 0 15;
+    -fx-background-color: white;
+}
+
+.minimal-tab-pane .tab-header-background {
+    -fx-background-color: white;
+    -fx-border-color: #e5e5e5;
+    -fx-border-width: 0 0 1 0;
+}
+
+.minimal-tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: transparent;
+    -fx-padding: 10 20;
+    -fx-font-weight: normal;
+    -fx-text-fill: -fx-text-sub;
+}
+
+.minimal-tab-pane .tab:selected {
+    -fx-border-color: -fx-primary;
+    -fx-text-fill: -fx-primary;
+    -fx-font-weight: bold;
+}
+
+.minimal-tab-pane .tab:hover {
+    -fx-background-color: -fx-gray-bg;
+}
+
+.minimal-tab-pane .tab-pane .tab-content-area {
+    -fx-background-color: white;
+    -fx-padding: 0;
+}
+
+/* =============================================================================
+   LIST VIEW (Danh sách User - Messenger Style)
+   ============================================================================= */
+.messenger-list-view {
+    -fx-background-color: white;
+    -fx-padding: 5;
+    -fx-border-width: 0;
+}
+
+.messenger-list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8 10;
+    -fx-background-radius: 8;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+
+.messenger-list-view .list-cell:empty {
+    -fx-background-color: transparent;
+}
+
+.messenger-list-view .list-cell:filled:hover {
+    -fx-background-color: -fx-gray-bg;
+}
+
+.messenger-list-view .list-cell:filled:selected {
+    -fx-background-color: #E7F3FF;
+    -fx-text-fill: -fx-text-main;
+}
+
+/* Xóa viền focus mặc định */
+.messenger-list-view:focused {
+    -fx-background-insets: 0;
+    -fx-background-color: white;
+}
+
+.messenger-list-view .list-cell:focused {
+    -fx-background-insets: 0;
+}
+
+/* =============================================================================
+   RIGHT PANEL: CHAT AREA
+   ============================================================================= */
+.chat-header {
+    -fx-background-color: white;
+    -fx-padding: 12 15;
+    -fx-border-color: #e5e5e5;
+    -fx-border-width: 0 0 1 0;
+}
+
+.chat-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-main;
+}
+
+.chat-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: -fx-text-sub;
+}
+
+.typing-text {
+    -fx-font-size: 11px;
+    -fx-text-fill: -fx-text-sub;
+    -fx-font-style: italic;
+}
+
+.message-scroll-pane {
+    -fx-background-color: white;
+}
+
+/* =============================================================================
+   CHAT INPUT AREA (Phần nhập tin nhắn)
+   ============================================================================= */
+.chat-input-container {
+    -fx-padding: 12 15 15 15;
+    -fx-background-color: white;
+    -fx-border-color: #e5e5e5;
+    -fx-border-width: 1 0 0 0;
+}
+
+.input-wrapper {
+    -fx-background-color: -fx-gray-bg;
+    -fx-background-radius: 20;
+    -fx-padding: 8 15;
+}
+
+.styled-text-area {
+    -fx-background-color: transparent;
+    -fx-text-fill: black;
+    -fx-font-size: 13px;
+    -fx-padding: 2;
+}
+/* Xóa hết style mặc định của TextArea để nó trong suốt đè lên input-wrapper */
+.styled-text-area .scroll-pane { -fx-background-color: transparent; }
+.styled-text-area .scroll-pane .viewport { -fx-background-color: transparent; }
+.styled-text-area .content { -fx-background-color: transparent; }
+
+/* Các nút chức năng trong chat */
+.icon-button-transparent {
+    -fx-background-color: #E4E6EB;
+    -fx-text-fill: #65676B;
+    -fx-font-size: 20px;
+    -fx-cursor: hand;
+    -fx-background-radius: 50%;
+    -fx-min-width: 36px;
+    -fx-pref-width: 36px;
+    -fx-max-width: 36px;
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+    -fx-max-height: 36px;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+.icon-button-transparent:hover {
+    -fx-background-color: #D8DADF;
+}
+
+.icon-button-transparent:disabled {
+    -fx-background-color: #F0F2F5;
+    -fx-text-fill: #BCC0C4;
+    -fx-opacity: 1.0;
+}
+
+.send-button {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+    -fx-background-radius: 50%;
+    -fx-min-width: 36px;
+    -fx-pref-width: 36px;
+    -fx-max-width: 36px;
+    -fx-min-height: 36px;
+    -fx-pref-height: 36px;
+    -fx-max-height: 36px;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+.send-button:hover {
+    -fx-background-color: #006FE6;
+}
+
+.send-button:disabled {
+    -fx-background-color: #E4E6EB;
+    -fx-text-fill: #BCC0C4;
+    -fx-opacity: 1.0;
+}
+
+.action-icon-button {
+    -fx-background-color: #E7F3FF;
+    -fx-font-size: 20px;
+    -fx-cursor: hand;
+    -fx-text-fill: -fx-primary;
+    -fx-padding: 8 12;
+    -fx-background-radius: 6;
+    -fx-border-width: 0;
+}
+
+.action-icon-button:hover {
+    -fx-background-color: #BBDEFB;
+}
+
+.text-button {
+    -fx-background-color: #E7F3FF;
+    -fx-text-fill: -fx-primary;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-padding: 8 16;
+    -fx-background-radius: 6;
+    -fx-border-width: 0;
+}
+
+.text-button:hover {
+    -fx-background-color: #BBDEFB;
+}
+
+.text-button-danger {
+    -fx-background-color: #FFEBEE;
+    -fx-text-fill: #dc3545;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-padding: 8 16;
+    -fx-background-radius: 6;
+    -fx-border-width: 0;
+}
+
+.text-button-danger:hover {
+    -fx-background-color: #FFCDD2;
+}
+
+/* =============================================================================
+   MESSAGE BUBBLES (Chat Messages)
+   ============================================================================= */
+.message-bubble {
+    -fx-background-radius: 18;
+    -fx-padding: 10 15;
+    -fx-max-width: 400px;
+}
+
+.message-bubble-sent {
+    -fx-background-color: #0084FF;
+    -fx-background-radius: 18 18 4 18;
+}
+
+.message-bubble-received {
+    -fx-background-color: #E4E6EB;
+    -fx-background-radius: 18 18 18 4;
+}
+
+.message-text-sent {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+.message-text-received {
+    -fx-text-fill: #050505;
+    -fx-font-size: 13px;
+}
+
+.message-timestamp {
+    -fx-font-size: 10px;
+    -fx-text-fill: #65676B;
+}
+
+.message-timestamp-sent {
+    -fx-font-size: 10px;
+    -fx-text-fill: rgba(255,255,255,0.7);
+}
+
+/* Hiệu ứng shadow nhẹ cho bubbles */
+.message-bubble-shadow {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 3, 0, 0, 1);
+}
+
+/* =============================================================================
+   MAIN BACKGROUND
+   ============================================================================= */
+.main-background {
+    -fx-background-color: white;
+}
+
+/* =============================================================================
+   UTILITY CLASSES
+   ============================================================================= */
+.hover-effect:hover {
+    -fx-background-color: #F0F2F5;
+    -fx-cursor: hand;
+}
+
+/* Rounded corners cho các container */
+.rounded {
+    -fx-background-radius: 8;
+}
+
+.rounded-large {
+    -fx-background-radius: 12;
+}
+
+/* Shadow effects */
+.shadow-light {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 4, 0, 0, 1);
+}
+
+.shadow-medium {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 6, 0, 0, 2);
+}

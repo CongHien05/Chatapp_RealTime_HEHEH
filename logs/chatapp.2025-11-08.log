@@ -1,0 +1,1344 @@
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 15:42:08 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 15:42:08 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@48c76607
+2025-11-08 15:42:08 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection pool initialized successfully.
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection test: SUCCESS
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection successful
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Creating RMI registry on port 1099...
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Chat Service...
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatServiceImpl initialized
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatService bound to registry
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Video Service...
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoServiceImpl initialized
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoService bound to registry
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Group Service...
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupServiceImpl initialized
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupService bound to registry
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing File Service...
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileServiceImpl initialized. Upload dir: D:\javavip\danbainoso\uploads
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileService bound to registry
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting WebSocket Server...
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server initialized on port 8887
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Server started on port 8887
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Server is running!
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Host: localhost
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Port: 1099
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Port: 8887
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database: jdbc:mysql://localhost:3306/chatapp_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Services: Chat, Video, Group, File
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:42:08 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Press Ctrl+C to stop the server
+2025-11-08 15:42:09 [WebSocketSelector-47] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server started successfully on port 8887
+2025-11-08 15:42:19 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 15:42:19 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 15:42:19 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 15:42:19 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 15:42:25 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 15:42:25 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 15:42:25 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 15:42:25 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 15:42:33 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 15:42:34 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 15:42:34 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 15:42:34 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 15:42:40 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 15:42:40 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 15:42:40 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 15:42:40 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 15:42:53 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message saved: 15
+2025-11-08 15:42:53 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message sent from user 6 to user 7
+2025-11-08 15:42:58 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 15:42:58 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 15:42:58 [RMI TCP Connection(4)-192.168.75.1] ERROR o.e.danbainoso.utils.LoggerUtil - Error initiating call
+java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-08 15:42:58 [Thread-23] ERROR o.e.danbainoso.utils.LoggerUtil - Error starting outgoing call
+java.rmi.ServerException: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:392)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:304)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:280)
+	at java.rmi/sun.rmi.server.UnicastRef.invoke(UnicastRef.java:166)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:215)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:160)
+	at jdk.proxy2/jdk.proxy2.$Proxy9.initiateCall(Unknown Source)
+	at org.example.danbainoso/org.example.danbainoso.client.ui.VideoCallController.lambda$startOutgoingCall$5(VideoCallController.java:89)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 common frames omitted
+Caused by: java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	... 15 common frames omitted
+2025-11-08 15:44:49 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-08 15:44:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 15:44:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 15:44:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 15:44:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 15:44:51 [RMI TCP Connection(8)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-08 15:44:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 15:44:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 15:44:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 15:44:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 15:45:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 15:45:23 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@bb9e6dc
+2025-11-08 15:45:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection pool initialized successfully.
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection test: SUCCESS
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection successful
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Creating RMI registry on port 1099...
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Chat Service...
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatServiceImpl initialized
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatService bound to registry
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Video Service...
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoServiceImpl initialized
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoService bound to registry
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Group Service...
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupServiceImpl initialized
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupService bound to registry
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing File Service...
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileServiceImpl initialized. Upload dir: D:\javavip\danbainoso\uploads
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileService bound to registry
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting WebSocket Server...
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server initialized on port 8887
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Server started on port 8887
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Server is running!
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Host: localhost
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Port: 1099
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Port: 8887
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database: jdbc:mysql://localhost:3306/chatapp_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Services: Chat, Video, Group, File
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:45:23 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Press Ctrl+C to stop the server
+2025-11-08 15:45:23 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server started successfully on port 8887
+2025-11-08 15:45:32 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 15:45:32 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 15:45:32 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 15:45:32 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 15:45:34 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 15:45:34 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 15:45:34 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 15:45:35 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 15:45:48 [RMI TCP Connection(5)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 15:45:48 [RMI TCP Connection(5)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 15:45:48 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 15:45:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 15:45:50 [RMI TCP Connection(7)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 15:45:50 [RMI TCP Connection(7)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 15:45:51 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 15:45:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 15:46:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 15:46:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 15:46:02 [RMI TCP Connection(7)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 6 to user 7
+2025-11-08 15:46:02 [Thread-18] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 1
+2025-11-08 15:46:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-08 15:46:06 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming stopped
+2025-11-08 15:46:06 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture stopped
+2025-11-08 15:46:06 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler cleaned up
+2025-11-08 15:46:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 15:46:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 15:46:13 [RMI TCP Connection(5)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 7 to user 6
+2025-11-08 15:46:13 [Thread-30] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 2
+2025-11-08 15:46:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-08 15:46:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming stopped
+2025-11-08 15:46:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture stopped
+2025-11-08 15:46:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler cleaned up
+2025-11-08 15:47:27 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 15:47:27 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 15:47:27 [RMI TCP Connection(5)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 7 to user 6
+2025-11-08 15:47:27 [Thread-81] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 3
+2025-11-08 15:47:27 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-08 15:47:31 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming stopped
+2025-11-08 15:47:31 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture stopped
+2025-11-08 15:47:31 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler cleaned up
+2025-11-08 15:49:13 [RMI TCP Connection(5)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-08 15:49:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 15:49:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 15:49:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 15:49:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 15:49:15 [RMI TCP Connection(8)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-08 15:49:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 15:49:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 15:49:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 15:49:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 15:50:29 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:50:29 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 15:50:29 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:50:29 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 15:50:29 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 15:50:30 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@bb9e6dc
+2025-11-08 15:50:30 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection pool initialized successfully.
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection test: SUCCESS
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection successful
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Creating RMI registry on port 1099...
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Chat Service...
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatServiceImpl initialized
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatService bound to registry
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Video Service...
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoServiceImpl initialized
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoService bound to registry
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Group Service...
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupServiceImpl initialized
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupService bound to registry
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing File Service...
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileServiceImpl initialized. Upload dir: D:\javavip\danbainoso\uploads
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileService bound to registry
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting WebSocket Server...
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server initialized on port 8887
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Server started on port 8887
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Server is running!
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Host: localhost
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Port: 1099
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Port: 8887
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database: jdbc:mysql://localhost:3306/chatapp_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Services: Chat, Video, Group, File
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 15:50:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Press Ctrl+C to stop the server
+2025-11-08 15:50:30 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server started successfully on port 8887
+2025-11-08 15:50:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 15:50:36 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 15:50:36 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 15:50:37 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 15:50:41 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 15:50:41 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 15:50:42 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 15:50:42 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 15:50:45 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 15:50:46 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 15:50:46 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 15:50:46 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 15:50:55 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 15:50:55 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 15:50:55 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 15:50:55 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 15:51:05 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 15:51:05 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 15:51:05 [RMI TCP Connection(5)-192.168.75.1] ERROR o.e.danbainoso.utils.LoggerUtil - Error initiating call
+java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-08 15:51:05 [Thread-26] ERROR o.e.danbainoso.utils.LoggerUtil - Error starting outgoing call
+java.rmi.ServerException: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:392)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:304)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:280)
+	at java.rmi/sun.rmi.server.UnicastRef.invoke(UnicastRef.java:166)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:215)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:160)
+	at jdk.proxy2/jdk.proxy2.$Proxy9.initiateCall(Unknown Source)
+	at org.example.danbainoso/org.example.danbainoso.client.ui.VideoCallController.lambda$startOutgoingCall$5(VideoCallController.java:89)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 common frames omitted
+Caused by: java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	... 15 common frames omitted
+2025-11-08 15:51:16 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-08 15:51:16 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 15:51:16 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 15:51:16 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 15:51:20 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to GroupService
+2025-11-08 15:51:28 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Group created: d by user 7
+2025-11-08 15:51:28 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Group created: d by user 7
+2025-11-08 15:51:33 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-08 15:51:33 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 15:51:33 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 15:51:33 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 15:51:33 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 19:41:54 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:41:54 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 19:41:54 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:41:54 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 19:41:54 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 19:41:55 [main] ERROR o.e.danbainoso.utils.LoggerUtil - Failed to initialize database connection pool
+com.zaxxer.hikari.pool.HikariPool$PoolInitializationException: Failed to initialize pool: Communications link failure
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.throwPoolInitializationException(HikariPool.java:584)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:571)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.HikariDataSource.<init>(HikariDataSource.java:80)
+	at org.example.danbainoso/org.example.danbainoso.database.DatabaseConnection.<clinit>(DatabaseConnection.java:48)
+	at org.example.danbainoso/org.example.danbainoso.server.ServerMain.main(ServerMain.java:22)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	... 4 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+	... 12 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:760)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+	... 15 common frames omitted
+2025-11-08 19:42:25 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:42:25 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 19:42:25 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:42:25 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 19:42:25 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 19:42:26 [main] ERROR o.e.danbainoso.utils.LoggerUtil - Failed to initialize database connection pool
+com.zaxxer.hikari.pool.HikariPool$PoolInitializationException: Failed to initialize pool: Communications link failure
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.throwPoolInitializationException(HikariPool.java:584)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:571)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.HikariDataSource.<init>(HikariDataSource.java:80)
+	at org.example.danbainoso/org.example.danbainoso.database.DatabaseConnection.<clinit>(DatabaseConnection.java:48)
+	at org.example.danbainoso/org.example.danbainoso.server.ServerMain.main(ServerMain.java:22)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	... 4 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+	... 12 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:760)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+	... 15 common frames omitted
+2025-11-08 19:43:41 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:43:41 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 19:43:41 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:43:41 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 19:43:41 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 19:43:42 [main] ERROR o.e.danbainoso.utils.LoggerUtil - Failed to initialize database connection pool
+com.zaxxer.hikari.pool.HikariPool$PoolInitializationException: Failed to initialize pool: Communications link failure
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.throwPoolInitializationException(HikariPool.java:584)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:571)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.HikariDataSource.<init>(HikariDataSource.java:80)
+	at org.example.danbainoso/org.example.danbainoso.database.DatabaseConnection.<clinit>(DatabaseConnection.java:48)
+	at org.example.danbainoso/org.example.danbainoso.server.ServerMain.main(ServerMain.java:22)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	... 4 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+	... 12 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:760)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+	... 15 common frames omitted
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 19:47:44 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 19:47:44 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@bb9e6dc
+2025-11-08 19:47:44 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection pool initialized successfully.
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection test: SUCCESS
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection successful
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Creating RMI registry on port 1099...
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Chat Service...
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatServiceImpl initialized
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatService bound to registry
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Video Service...
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoServiceImpl initialized
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoService bound to registry
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Group Service...
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupServiceImpl initialized
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupService bound to registry
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing File Service...
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileServiceImpl initialized. Upload dir: D:\javavip\danbainoso\uploads
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileService bound to registry
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting WebSocket Server...
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server initialized on port 8887
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Server started on port 8887
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Server is running!
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Host: localhost
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Port: 1099
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Port: 8887
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database: jdbc:mysql://localhost:3306/chatapp_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Services: Chat, Video, Group, File
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:47:44 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Press Ctrl+C to stop the server
+2025-11-08 19:47:44 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server started successfully on port 8887
+2025-11-08 19:47:56 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 19:47:56 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 19:47:56 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 19:47:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 19:48:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 19:48:02 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 19:48:02 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 19:48:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 19:48:11 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 19:48:11 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 19:48:11 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 19:48:11 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 19:48:12 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 19:48:12 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 19:48:12 [WebSocketWorker-37] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:63119
+2025-11-08 19:48:12 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 19:48:12 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 7
+2025-11-08 19:48:12 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 19:48:12 [WebSocketWorker-37] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 registered to WebSocket
+2025-11-08 19:48:12 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 19:48:14 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 19:48:14 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 19:48:14 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 19:48:14 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 19:48:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 19:48:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 19:48:15 [WebSocketWorker-38] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:63123
+2025-11-08 19:48:15 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 19:48:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 6
+2025-11-08 19:48:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 19:48:15 [WebSocketWorker-38] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 registered to WebSocket
+2025-11-08 19:48:15 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 19:48:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 19:48:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 19:48:23 [RMI TCP Connection(4)-192.168.75.1] ERROR o.e.danbainoso.utils.LoggerUtil - Error initiating call
+java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-08 19:48:23 [Thread-20] ERROR o.e.danbainoso.utils.LoggerUtil - Error starting outgoing call
+java.rmi.ServerException: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:392)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:304)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:280)
+	at java.rmi/sun.rmi.server.UnicastRef.invoke(UnicastRef.java:166)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:215)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:160)
+	at jdk.proxy2/jdk.proxy2.$Proxy9.initiateCall(Unknown Source)
+	at org.example.danbainoso/org.example.danbainoso.client.ui.VideoCallController.lambda$startOutgoingCall$5(VideoCallController.java:100)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 common frames omitted
+Caused by: java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	... 15 common frames omitted
+2025-11-08 19:48:56 [RMI TCP Connection(2)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-08 19:48:56 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 19:48:56 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 19:48:56 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 19:48:56 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 19:48:57 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-08 19:48:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 19:48:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 19:48:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 19:48:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 19:54:19 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:63123
+2025-11-08 19:54:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 19:54:23 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 19:54:23 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 19:54:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 19:54:30 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:63119
+2025-11-08 19:54:33 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 19:54:33 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 19:54:33 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 19:54:33 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 19:54:37 [RMI TCP Connection(13)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 19:54:37 [RMI TCP Connection(13)-192.168.75.1] WARN  o.e.danbainoso.utils.LoggerUtil - Login failed for user: khanh
+2025-11-08 19:54:41 [RMI TCP Connection(13)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 19:54:41 [RMI TCP Connection(13)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 19:54:41 [Thread-9] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 19:54:41 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 19:54:41 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 19:54:41 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 19:54:41 [WebSocketWorker-39] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64336
+2025-11-08 19:54:41 [WebSocketConnectReadThread-51] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 19:54:41 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 6
+2025-11-08 19:54:41 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 19:54:41 [WebSocketWorker-39] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 registered to WebSocket
+2025-11-08 19:54:41 [WebSocketConnectReadThread-51] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 19:54:48 [RMI TCP Connection(15)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 19:54:48 [RMI TCP Connection(15)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 19:54:48 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 19:54:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 19:54:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 19:54:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 19:54:48 [WebSocketWorker-40] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64340
+2025-11-08 19:54:48 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 19:54:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 7
+2025-11-08 19:54:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 19:54:48 [WebSocketWorker-40] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 registered to WebSocket
+2025-11-08 19:54:48 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 19:54:54 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:64336
+2025-11-08 19:54:54 [WebSocketConnectReadThread-51] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: 
+2025-11-08 19:54:54 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to GroupService
+2025-11-08 19:55:03 [RMI TCP Connection(13)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 removed from group 2
+2025-11-08 19:55:05 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 19:55:05 [WebSocketWorker-41] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64343
+2025-11-08 19:55:05 [WebSocketConnectReadThread-76] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 19:55:05 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 6
+2025-11-08 19:55:05 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 19:55:05 [WebSocketWorker-41] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 registered to WebSocket
+2025-11-08 19:55:05 [WebSocketConnectReadThread-76] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 19:55:10 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 19:55:10 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 19:55:10 [RMI TCP Connection(13)-192.168.75.1] ERROR o.e.danbainoso.utils.LoggerUtil - Error initiating call
+java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-08 19:55:10 [Thread-44] ERROR o.e.danbainoso.utils.LoggerUtil - Error starting outgoing call
+java.rmi.ServerException: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:392)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:304)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:280)
+	at java.rmi/sun.rmi.server.UnicastRef.invoke(UnicastRef.java:166)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:215)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:160)
+	at jdk.proxy2/jdk.proxy2.$Proxy9.initiateCall(Unknown Source)
+	at org.example.danbainoso/org.example.danbainoso.client.ui.VideoCallController.lambda$startOutgoingCall$5(VideoCallController.java:100)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 common frames omitted
+Caused by: java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:38)
+	... 15 common frames omitted
+2025-11-08 19:55:23 [RMI TCP Connection(15)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-08 19:55:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 19:55:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 19:55:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 19:55:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 19:55:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:55:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 19:55:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:55:30 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 19:55:30 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 19:55:31 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@bb9e6dc
+2025-11-08 19:55:31 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection pool initialized successfully.
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection test: SUCCESS
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection successful
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Creating RMI registry on port 1099...
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Chat Service...
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatServiceImpl initialized
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatService bound to registry
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Video Service...
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoServiceImpl initialized
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoService bound to registry
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Group Service...
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupServiceImpl initialized
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupService bound to registry
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing File Service...
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileServiceImpl initialized. Upload dir: D:\javavip\danbainoso\uploads
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileService bound to registry
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting WebSocket Server...
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server initialized on port 8887
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Server started on port 8887
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Server is running!
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Host: localhost
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Port: 1099
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Port: 8887
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database: jdbc:mysql://localhost:3306/chatapp_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Services: Chat, Video, Group, File
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 19:55:31 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Press Ctrl+C to stop the server
+2025-11-08 19:55:31 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server started successfully on port 8887
+2025-11-08 19:55:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 19:55:36 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 19:55:36 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 19:55:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 19:55:40 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 19:55:41 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 19:55:41 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 19:55:41 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 19:55:49 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 19:55:50 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 19:55:50 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 19:55:50 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 19:55:50 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 19:55:50 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 19:55:50 [WebSocketWorker-37] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64370
+2025-11-08 19:55:50 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 19:55:50 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 7
+2025-11-08 19:55:50 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 19:55:50 [WebSocketWorker-37] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 registered to WebSocket
+2025-11-08 19:55:50 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 19:55:58 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 19:55:58 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 19:55:58 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 19:55:58 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 19:55:59 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 19:55:59 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 19:55:59 [WebSocketWorker-38] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64373
+2025-11-08 19:55:59 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 19:55:59 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 6
+2025-11-08 19:55:59 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 19:55:59 [WebSocketWorker-38] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 registered to WebSocket
+2025-11-08 19:55:59 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 19:56:03 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 19:56:03 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 19:56:03 [RMI TCP Connection(6)-192.168.75.1] ERROR o.e.danbainoso.utils.LoggerUtil - Error initiating call
+java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-08 19:56:03 [Thread-17] ERROR o.e.danbainoso.utils.LoggerUtil - Error starting outgoing call
+java.rmi.ServerException: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:392)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:304)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:280)
+	at java.rmi/sun.rmi.server.UnicastRef.invoke(UnicastRef.java:166)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:215)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:160)
+	at jdk.proxy2/jdk.proxy2.$Proxy9.initiateCall(Unknown Source)
+	at org.example.danbainoso/org.example.danbainoso.client.ui.VideoCallController.lambda$startOutgoingCall$5(VideoCallController.java:100)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 common frames omitted
+Caused by: java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:36)
+	... 15 common frames omitted
+2025-11-08 19:56:08 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 19:56:08 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 19:56:08 [RMI TCP Connection(4)-192.168.75.1] ERROR o.e.danbainoso.utils.LoggerUtil - Error initiating call
+java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-08 19:56:08 [Thread-20] ERROR o.e.danbainoso.utils.LoggerUtil - Error starting outgoing call
+java.rmi.ServerException: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:392)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:304)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:280)
+	at java.rmi/sun.rmi.server.UnicastRef.invoke(UnicastRef.java:166)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:215)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:160)
+	at jdk.proxy2/jdk.proxy2.$Proxy9.initiateCall(Unknown Source)
+	at org.example.danbainoso/org.example.danbainoso.client.ui.VideoCallController.lambda$startOutgoingCall$5(VideoCallController.java:100)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 common frames omitted
+Caused by: java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:36)
+	... 15 common frames omitted
+2025-11-08 19:56:11 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 19:56:11 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 19:56:11 [RMI TCP Connection(5)-192.168.75.1] ERROR o.e.danbainoso.utils.LoggerUtil - Error initiating call
+java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2025-11-08 19:56:11 [Thread-23] ERROR o.e.danbainoso.utils.LoggerUtil - Error starting outgoing call
+java.rmi.ServerException: RemoteException occurred in server thread; nested exception is: 
+	java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:392)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.exceptionReceivedFromServer(StreamRemoteCall.java:304)
+	at java.rmi/sun.rmi.transport.StreamRemoteCall.executeCall(StreamRemoteCall.java:280)
+	at java.rmi/sun.rmi.server.UnicastRef.invoke(UnicastRef.java:166)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invokeRemoteMethod(RemoteObjectInvocationHandler.java:215)
+	at java.rmi/java.rmi.server.RemoteObjectInvocationHandler.invoke(RemoteObjectInvocationHandler.java:160)
+	at jdk.proxy2/jdk.proxy2.$Proxy9.initiateCall(Unknown Source)
+	at org.example.danbainoso/org.example.danbainoso.client.ui.VideoCallController.lambda$startOutgoingCall$5(VideoCallController.java:100)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.rmi.RemoteException: Failed to initiate call; nested exception is: 
+	java.sql.SQLException: Data truncated for column 'status' at row 1
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.rmi/sun.rmi.server.UnicastServerRef.dispatch(UnicastServerRef.java:360)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:200)
+	at java.rmi/sun.rmi.transport.Transport$1.run(Transport.java:197)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:714)
+	at java.rmi/sun.rmi.transport.Transport.serviceCall(Transport.java:196)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport.handleMessages(TCPTransport.java:598)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run0(TCPTransport.java:844)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.lambda$run$0(TCPTransport.java:721)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.rmi/sun.rmi.transport.tcp.TCPTransport$ConnectionHandler.run(TCPTransport.java:720)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	... 1 common frames omitted
+Caused by: java.sql.SQLException: Data truncated for column 'status' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.serverExecute(ServerPreparedStatement.java:555)
+	at com.mysql.cj.jdbc.ServerPreparedStatement.executeInternal(ServerPreparedStatement.java:339)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari@5.1.0/com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.example.danbainoso/org.example.danbainoso.server.VideoServiceImpl.initiateCall(VideoServiceImpl.java:36)
+	... 15 common frames omitted
+2025-11-08 19:56:13 [RMI TCP Connection(9)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-08 19:56:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 19:56:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 19:56:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 19:56:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 19:56:14 [RMI TCP Connection(7)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-08 19:56:14 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 19:56:14 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 19:56:14 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 19:56:14 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-08 20:00:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-08 20:00:03 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@bb9e6dc
+2025-11-08 20:00:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection pool initialized successfully.
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection test: SUCCESS
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection successful
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Creating RMI registry on port 1099...
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Chat Service...
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatServiceImpl initialized
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatService bound to registry
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Video Service...
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoServiceImpl initialized
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoService bound to registry
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Group Service...
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupServiceImpl initialized
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupService bound to registry
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing File Service...
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileServiceImpl initialized. Upload dir: D:\javavip\danbainoso\uploads
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileService bound to registry
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting WebSocket Server...
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server initialized on port 8887
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Server started on port 8887
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Server is running!
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Host: localhost
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Port: 1099
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Port: 8887
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database: jdbc:mysql://localhost:3306/chatapp_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Services: Chat, Video, Group, File
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-08 20:00:03 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Press Ctrl+C to stop the server
+2025-11-08 20:00:03 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server started successfully on port 8887
+2025-11-08 20:00:12 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 20:00:12 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 20:00:12 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 20:00:13 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 20:00:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 20:00:17 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 20:00:18 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 20:00:18 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 20:00:28 [RMI TCP Connection(5)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 20:00:28 [RMI TCP Connection(5)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 20:00:28 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 20:00:28 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 20:00:28 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 20:00:29 [WebSocketWorker-37] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:52055
+2025-11-08 20:00:29 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 6
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 20:00:29 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 20:00:29 [WebSocketWorker-37] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 registered to WebSocket
+2025-11-08 20:00:29 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 20:00:29 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 20:00:29 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 20:00:29 [WebSocketWorker-38] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:52057
+2025-11-08 20:00:29 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 7
+2025-11-08 20:00:29 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 20:00:29 [WebSocketWorker-38] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 registered to WebSocket
+2025-11-08 20:00:29 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 20:00:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 20:00:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 20:00:36 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Insert affected rows: 1
+2025-11-08 20:00:36 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 7 to user 6 with status PENDING
+2025-11-08 20:00:36 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Verified call 4 in DB with status: pending
+2025-11-08 20:00:36 [Thread-18] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 4
+2025-11-08 20:00:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-08 20:00:38 [Thread-18] INFO  o.e.danbainoso.utils.LoggerUtil - Attempting to accept call 4
+2025-11-08 20:00:38 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call 4 accepted
+2025-11-08 20:00:38 [Thread-18] INFO  o.e.danbainoso.utils.LoggerUtil - Accept call result: true
+2025-11-08 20:00:38 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming started
+2025-11-08 20:00:38 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Call started with khanh
+2025-11-08 20:00:54 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message saved: 16
+2025-11-08 20:00:54 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message sent from user 6 to user 7
+2025-11-08 20:00:54 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Pushed message notification to user 7
+2025-11-08 20:00:54 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - New message from khánh: s
+2025-11-08 20:00:54 [JavaFX Application Thread] WARN  o.e.danbainoso.utils.LoggerUtil - Primary stage not set, cannot show popup
+2025-11-08 20:01:03 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 20:01:03 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 20:01:03 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Insert affected rows: 1
+2025-11-08 20:01:03 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 7 to user 6 with status PENDING
+2025-11-08 20:01:03 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Verified call 5 in DB with status: pending
+2025-11-08 20:01:03 [Thread-41] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 5
+2025-11-08 20:01:03 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-08 20:01:05 [Thread-41] INFO  o.e.danbainoso.utils.LoggerUtil - Attempting to accept call 5
+2025-11-08 20:01:05 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call 5 accepted
+2025-11-08 20:01:05 [Thread-41] INFO  o.e.danbainoso.utils.LoggerUtil - Accept call result: true
+2025-11-08 20:01:05 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming started
+2025-11-08 20:01:05 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Call started with khanh
+2025-11-08 20:01:16 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: 
+2025-11-08 20:01:16 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:52055
+2025-11-08 20:01:16 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-08 20:01:16 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 20:01:16 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 20:01:16 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 20:01:24 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:52057
+2025-11-08 20:01:27 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 20:01:27 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 20:01:27 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 20:01:27 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 20:01:36 [RMI TCP Connection(11)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-08 20:01:36 [RMI TCP Connection(11)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-08 20:01:36 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-08 20:01:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-08 20:01:36 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 20:01:37 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 20:01:37 [WebSocketWorker-39] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64423
+2025-11-08 20:01:37 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 20:01:37 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 6
+2025-11-08 20:01:37 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 20:01:37 [WebSocketWorker-39] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 registered to WebSocket
+2025-11-08 20:01:37 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 20:01:45 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-08 20:01:46 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-08 20:01:46 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-08 20:01:46 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-08 20:01:51 [RMI TCP Connection(14)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-08 20:01:52 [RMI TCP Connection(14)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-08 20:01:52 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-08 20:01:52 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-08 20:01:52 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-08 20:01:52 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-08 20:01:52 [WebSocketWorker-40] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64431
+2025-11-08 20:01:52 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-08 20:01:52 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 7
+2025-11-08 20:01:52 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-08 20:01:52 [WebSocketWorker-40] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 registered to WebSocket
+2025-11-08 20:01:52 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-08 20:01:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 20:01:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 20:01:57 [RMI TCP Connection(11)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Insert affected rows: 1
+2025-11-08 20:01:57 [RMI TCP Connection(11)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 6 to user 7 with status PENDING
+2025-11-08 20:01:57 [RMI TCP Connection(11)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Verified call 6 in DB with status: pending
+2025-11-08 20:01:57 [Thread-25] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 6
+2025-11-08 20:01:57 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-08 20:01:59 [Thread-25] INFO  o.e.danbainoso.utils.LoggerUtil - Attempting to accept call 6
+2025-11-08 20:01:59 [RMI TCP Connection(11)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call 6 accepted
+2025-11-08 20:01:59 [Thread-25] INFO  o.e.danbainoso.utils.LoggerUtil - Accept call result: true
+2025-11-08 20:01:59 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming started
+2025-11-08 20:01:59 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Call started with hien
+2025-11-08 20:02:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-08 20:02:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-08 20:02:02 [RMI TCP Connection(14)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Insert affected rows: 1
+2025-11-08 20:02:02 [RMI TCP Connection(14)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 7 to user 6 with status PENDING
+2025-11-08 20:02:02 [RMI TCP Connection(14)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Verified call 7 in DB with status: pending
+2025-11-08 20:02:02 [Thread-21] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 7
+2025-11-08 20:02:02 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-08 20:02:04 [Thread-21] INFO  o.e.danbainoso.utils.LoggerUtil - Attempting to accept call 7
+2025-11-08 20:02:04 [RMI TCP Connection(14)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call 7 accepted
+2025-11-08 20:02:04 [Thread-21] INFO  o.e.danbainoso.utils.LoggerUtil - Accept call result: true
+2025-11-08 20:02:04 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming started
+2025-11-08 20:02:04 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Call started with khanh
+2025-11-08 20:02:43 [WebSocketSelector-45] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:64431
+2025-11-08 20:02:43 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: 
+2025-11-08 20:02:43 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to GroupService
+2025-11-08 20:02:47 [RMI TCP Connection(14)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-08 20:02:47 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 20:02:47 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 20:02:47 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 20:02:47 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-08 20:02:48 [RMI TCP Connection(11)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-08 20:02:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-08 20:02:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-08 20:02:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-08 20:02:48 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped

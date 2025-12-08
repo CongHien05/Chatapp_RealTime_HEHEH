@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo cáo Đồ án: CSDL Quản lý Nhà hàng (PostgreSQL)</title>
+    <style>
+        /* CSS Reset & Basic Setup */
+        :root {
+            --primary-color: #336791; /* PostgreSQL Blue */
+            --dark-bg: #2d2d2d;
+            --light-text: #f8f8f2;
+            --light-bg: #f4f4f4;
+            --text-color: #333;
+            --card-bg: #ffffff;
+            --border-color: #ddd;
+
+            /* SQL Syntax Colors */
+            --sql-keyword: #569cd6; /* Keywords: SELECT, FROM, ... */
+            --sql-function: #dcdcaa; /* Functions: SUM, COUNT, ... */
+            --sql-string: #ce9178;   /* Strings: '...' */
+            --sql-comment: #6a9955;  /* Comments: -- ... */
+            --sql-number: #b5cea8;
+            --sql-operator: #d4d4d4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #555;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: var(--primary-color);
+            padding: 10px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+        }
+
+        nav a {
+            color: var(--card-bg);
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: 500;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #2a5275;
+        }
+
+        /* Sections */
+        section {
+            padding-top: 20px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        section h2 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--light-bg);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        section h3 {
+            font-size: 1.4rem;
+            color: #444;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        
+        section h4 {
+            font-size: 1.15rem;
+            color: #333;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Code Blocks */
+        pre {
+            background-color: var(--dark-bg);
+            color: var(--light-text);
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            white-space: pre;
+            margin: 20px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3) inset;
+        }
+
+        code {
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+            font-size: 0.95rem;
+        }
+
+        /* SQL Syntax Highlighting Classes */
+        .sql-keyword { color: var(--sql-keyword); font-weight: bold; }
+        .sql-function { color: var(--sql-function); }
+        .sql-string { color: var(--sql-string); }
+        .sql-comment { color: var(--sql-comment); font-style: italic; }
+        .sql-number { color: var(--sql-number); }
+        .sql-operator { color: var(--sql-operator); }
+        
+        /* Specific Styles */
+        #erd-placeholder {
+            border: 2px dashed var(--border-color);
+            padding: 50px;
+            text-align: center;
+            color: #777;
+            border-radius: 5px;
+            background-color: #fafafa;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BÁO CÁO HỆ QUẢN TRỊ CƠ SỞ DỮ LIỆU POSTGRESQL</h1>
+        <p>Đề tài: Xây dựng Cơ sở dữ liệu Quản lý Nhà hàng</p>
+    </header>
+
+    <nav>
+        <a href="#gioi-thieu">Chương 1: Giới thiệu</a>
+        <a href="#thiet-ke">Chương 2: Thiết kế CSDL</a>
+        <a href="#logic">Chương 3: Logic nghiệp vụ</a>
+        <a href="#demo">Chương 4: Truy vấn & Demo</a>
+        <a href="#ket-luan">Chương 5: Kết luận</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="gioi-thieu">
+            <h2>Chương 1: Giới thiệu</h2>
+
+            <h3>1.1. Đặt vấn đề</h3>
+            <p>Ngành dịch vụ ẩm thực (F&B) là một trong những ngành có tốc độ phát triển nhanh nhất, đi kèm với đó là sự cạnh tranh gay gắt.</p>
+            <p>Các nhà hàng truyền thống quản lý bằng sổ sách, ghi chép thủ công thường xuyên đối mặt với nhiều thách thức:</p>
+            <ul>
+                <li>Sai sót trong việc gọi món (order).</li>
+                <li>Chậm trễ trong quy trình chế biến của bếp.</li>
+                <li>Khó khăn khi thanh toán.</li>
+                <li>Gần như không thể thống kê doanh thu một cách chính xác và kịp thời.</li>
+            </ul>
+            <p>Việc xây dựng một hệ thống Cơ sở dữ liệu (CSDL) tập trung, nhất quán là giải pháp tất yếu, giúp tự động hóa quy trình nghiệp vụ và cung cấp cho nhà quản lý cái nhìn tổng quan về tình hình kinh doanh.</p>
+
+            <h3>1.2. Mục tiêu đồ án</h3>
+            <p>Đồ án này tập trung vào việc phân tích, thiết kế và triển khai một CSDL quan hệ trên hệ quản trị CSDL PostgreSQL.</p>
+            <p>Mục tiêu là xây dựng một nền tảng CSDL vững chắc, có khả năng xử lý các nghiệp vụ cốt lõi của một nhà hàng:</p>
+            <ul>
+                <li><strong>Quản lý Cấu hình:</strong> Quản lý khu vực, bàn, thực đơn (danh mục, món ăn) và tài khoản nhân viên.</li>
+                <li><strong>Quản lý Vận hành:</strong> Xử lý quy trình gọi món, thanh toán.</li>
+                <li><strong>Điều phối Bếp:</strong> Xây dựng quy trình riêng để gửi đơn hàng xuống bếp và theo dõi trạng thái chế biến.</li>
+                <li><strong>Báo cáo & Thống kê:</strong> Cung cấp dữ liệu nền tảng cho các báo cáo doanh thu, món bán chạy, hiệu suất...</li>
+            </ul>
+
+            <h3>1.3. Công nghệ sử dụng</h3>
+            <ul>
+                <li><strong>Hệ quản trị CSDL:</strong> PostgreSQL 🐘</li>
+                <li><strong>Ngôn ngữ truy vấn:</strong> SQL (chuẩn PostgreSQL), PL/pgSQL (cho Functions và Triggers).</li>
+                <li><strong>Công cụ:</strong> pgAdmin (quản trị CSDL), draw.io (thiết kế ERD).</li>
+            </ul>
+        </section>
+
+        <section id="thiet-ke">
+            <h2>Chương 2: Phân tích và Thiết kế CSDL</h2>
+
+            <h3>2.1. Phân tích yêu cầu nghiệp vụ</h3>
+            <ul>
+                <li><strong>Quản lý khu vực/bàn:</strong> Nhà hàng có nhiều khu vực (areas), mỗi khu vực có nhiều bàn (tables) với các trạng thái (trống, đang dùng, đã đặt...).</li>
+                <li><strong>Quản lý thực đơn:</strong> Thực đơn chia theo danh mục (categories), mỗi danh mục có nhiều món (products).</li>
+                <li><strong>Quản lý nhân viên:</strong> Người dùng (users) có các vai trò (Quản lý, Phục vụ, Bếp).</li>
+                <li><strong>Quy trình Order:</strong> Nhân viên phục vụ tạo đơn hàng (orders) gắn với bàn. Khi thêm món vào (order_items), phải "chụp lại giá bán" (unit_price) tại thời điểm đó.</li>
+                <li><strong>Quy trình Bếp:</strong> Khi bấm "Gửi bếp", một (kitchen_orders) được tạo. Bếp chỉ làm việc dựa trên phiếu này để tránh nhầm lẫn khi khách gọi thêm món.</li>
+            </ul>
+
+            <h3>2.2. Mô hình Quan hệ Thực thể (ERD)</h3>
+            <div id="erd-placeholder">
+                <p><strong>(Dán hình ảnh Sơ đồ ERD của bạn vào đây)</strong></p>
+                <p>Bạn có thể chụp ảnh sơ đồ của mình và thay thế thẻ div này bằng: <br> <code>&lt;img src="ten_file_anh_erd.png" alt="Sơ đồ ERD" style="width:100%;"&gt;</code></p>
+            </div>
+            
+            <h3>2.3. Lược đồ CSDL Logic (Các bảng chính)</h3>
+            <pre><code><span class="sql-comment">-- Bảng cấu hình</span>
+<span class="sql-keyword">areas</span> (id SERIAL, name VARCHAR, ...)
+<span class="sql-keyword">tables</span> (id SERIAL, name VARCHAR, area_id INT, status e_table_status, ...)
+<span class="sql-keyword">categories</span> (id SERIAL, name VARCHAR, ...)
+<span class="sql-keyword">products</span> (id SERIAL, name VARCHAR, price DECIMAL, category_id INT, ...)
+<span class="sql-keyword">users</span> (id SERIAL, username VARCHAR, password VARCHAR, role e_user_role, ...)
+
+<span class="sql-comment">-- Bảng nghiệp vụ Order</span>
+<span class="sql-keyword">orders</span> (id SERIAL, table_id INT, user_id INT, status e_order_status, total_amount DECIMAL, ...)
+<span class="sql-keyword">order_items</span> (id SERIAL, order_id INT, product_id INT, quantity INT, unit_price DECIMAL, total_price DECIMAL, ...)
+
+<span class="sql-comment">-- Bảng nghiệp vụ Bếp</span>
+<span class="sql-keyword">kitchen_orders</span> (id SERIAL, order_id INT, table_id INT, status e_kitchen_status, ...)
+<span class="sql-keyword">kitchen_order_items</span> (id SERIAL, kitchen_order_id INT, product_id INT, item_name VARCHAR, quantity INT, ...)
+</code></pre>
+        </section>
+
+        <section id="logic">
+            <h2>Chương 3: Triển khai Logic nghiệp vụ (Functions & Triggers)</h2>
+            <p>Sử dụng các Hàm (Functions) và Bẫy (Triggers) của PostgreSQL để đảm bảo tính nhất quán và tự động hóa.</p>
+
+            <h3>3.1. Trigger tự động cập nhật <code>updated_at</code></h3>
+            <p>Do PostgreSQL không có <code>ON UPDATE current_timestamp</code>, chúng ta phải tự định nghĩa hàm trigger chung.</p>
+            <h4>1. Hàm (Function)</h4>
+            <pre><code><span class="sql-keyword">CREATE OR REPLACE FUNCTION</span> <span class="sql-function">fn_trigger_set_timestamp</span>()
+<span class="sql-keyword">RETURNS TRIGGER AS</span> $$
+<span class="sql-keyword">BEGIN</span>
+    <span class="sql-keyword">NEW</span>.updated_at <span class="sql-operator">=</span> <span class="sql-function">NOW</span>();
+    <span class="sql-keyword">RETURN NEW</span>;
+<span class="sql-keyword">END</span>;
+$$ <span class="sql-keyword">LANGUAGE</span> plpgsql;
+</code></pre>
+            <h4>2. Gắn Trigger (ví dụ cho bảng products)</h4>
+            <pre><code><span class="sql-keyword">CREATE TRIGGER</span> set_timestamp
+<span class="sql-keyword">BEFORE UPDATE ON</span> products
+<span class="sql-keyword">FOR EACH ROW</span>
+<span class="sql-keyword">EXECUTE PROCEDURE</span> <span class="sql-function">fn_trigger_set_timestamp</span>();
+</code></pre>
+
+            <h3>3.2. Trigger tự động tính tổng tiền Hóa đơn</h3>
+            <p>Khi một món được thêm, sửa, hoặc xóa khỏi <code>order_items</code>, tổng tiền <code>total_amount</code> của <code>orders</code> phải được tự động tính toán lại.</p>
+            <h4>1. Hàm (Function)</h4>
+            <pre><code><span class="sql-keyword">CREATE OR REPLACE FUNCTION</span> <span class="sql-function">fn_update_order_total</span>()
+<span class="sql-keyword">RETURNS TRIGGER AS</span> $$
+<span class="sql-keyword">DECLARE</span>
+    v_order_id INT;
+<span class="sql-keyword">BEGIN</span>
+    <span class="sql-comment">-- Xác định order_id (hỗ trợ cả INSERT, UPDATE, DELETE)</span>
+    <span class="sql-keyword">IF</span> (TG_OP <span class="sql-operator">=</span> <span class="sql-string">'DELETE'</span>) <span class="sql-keyword">THEN</span>
+        v_order_id :<span class="sql-operator">=</span> <span class="sql-keyword">OLD</span>.order_id;
+    <span class="sql-keyword">ELSE</span>
+        v_order_id :<span class="sql-operator">=</span> <span class="sql-keyword">NEW</span>.order_id;
+    <span class="sql-keyword">END IF</span>;
+
+    <span class="sql-comment">-- Cập nhật bảng 'orders'</span>
+    <span class="sql-keyword">UPDATE</span> orders
+    <span class="sql-keyword">SET</span> total_amount <span class="sql-operator">=</span> (
+            <span class="sql-keyword">SELECT</span> <span class="sql-function">COALESCE</span>(<span class="sql-function">SUM</span>(total_price), <span class="sql-number">0</span>)
+            <span class="sql-keyword">FROM</span> order_items
+            <span class="sql-keyword">WHERE</span> order_id <span class="sql-operator">=</span> v_order_id
+        ),
+        updated_at <span class="sql-operator">=</span> <span class="sql-function">NOW</span>()
+    <span class="sql-keyword">WHERE</span> id <span class="sql-operator">=</span> v_order_id;
+
+    <span class="sql-keyword">IF</span> (TG_OP <span class="sql-operator">=</span> <span class="sql-string">'DELETE'</span>) <span class="sql-keyword">THEN</span>
+        <span class="sql-keyword">RETURN OLD</span>;
+    <span class="sql-keyword">ELSE</span>
+        <span class="sql-keyword">RETURN NEW</span>;
+    <span class="sql-keyword">END IF</span>;
+<span class="sql-keyword">END</span>;
+$$ <span class="sql-keyword">LANGUAGE</span> plpgsql;
+</code></pre>
+            <h4>2. Gắn Trigger</h4>
+            <pre><code><span class="sql-keyword">CREATE TRIGGER</span> trg_order_items_changed
+<span class="sql-keyword">AFTER INSERT OR UPDATE OR DELETE ON</span> order_items
+<span class="sql-keyword">FOR EACH ROW</span>
+<span class="sql-keyword">EXECUTE PROCEDURE</span> <span class="sql-function">fn_update_order_total</span>();
+</code></pre>
+        </section>
+
+        <section id="demo">
+            <h2>Chương 4: Truy vấn và Báo cáo (PostgreSQL Queries)</h2>
+
+            <h3>4.1. Quy trình Nghiệp vụ (Waiter, Kitchen, Cashier)</h3>
+
+            <h4>1. Tạo Order mới và Thêm món (Waiter)</h4>
+            <pre><code><span class="sql-comment">-- Bước 1: Tạo đơn hàng cho bàn 1, nhân viên 3</span>
+<span class="sql-keyword">INSERT INTO</span> orders (table_id, user_id, order_number, notes) 
+<span class="sql-keyword">VALUES</span> (<span class="sql-number">1</span>, <span class="sql-number">3</span>, <span class="sql-string">'ORD202510200001'</span>, <span class="sql-string">'Không cay'</span>) <span class="sql-keyword">RETURNING</span> id; 
+<span class="sql-comment">-- Giả sử trả về id = 1</span>
+
+<span class="sql-comment">-- Bước 2: Cập nhật trạng thái bàn</span>
+<span class="sql-keyword">UPDATE</span> tables <span class="sql-keyword">SET</span> status <span class="sql-operator">=</span> <span class="sql-string">'occupied'</span> <span class="sql-keyword">WHERE</span> id <span class="sql-operator">=</span> <span class="sql-number">1</span>;
+
+<span class="sql-comment">-- Bước 3: Thêm 2 "Cơm tấm" (id=4) vào đơn hàng 1</span>
+<span class="sql-keyword">INSERT INTO</span> order_items (order_id, product_id, quantity, unit_price, total_price) 
+<span class="sql-keyword">SELECT</span> <span class="sql-number">1</span>, id, <span class="sql-number">2</span>, price, (price <span class="sql-operator">*</span> <span class="sql-number">2</span>) 
+<span class="sql-keyword">FROM</span> products 
+<span class="sql-keyword">WHERE</span> id <span class="sql-operator">=</span> <span class="sql-number">4</span>;
+<span class="sql-comment">-- (Trigger 'trg_order_items_changed' sẽ tự động chạy và cập nhật tổng tiền)</span>
+</code></pre>
+
+            <h4>2. Gửi và Xem phiếu Bếp (Kitchen)</h4>
+            <pre><code><span class="sql-comment">-- Bước 1: Nhân viên tạo phiếu bếp cho Order 1</span>
+<span class="sql-keyword">INSERT INTO</span> kitchen_orders (order_id, table_id, ...) 
+<span class="sql-keyword">SELECT</span> o.id, t.id, ... 
+<span class="sql-keyword">FROM</span> orders o <span class="sql-keyword">JOIN</span> tables t <span class="sql-keyword">ON</span> o.table_id <span class="sql-operator">=</span> t.id 
+<span class="sql-keyword">WHERE</span> o.id <span class="sql-operator">=</span> <span class="sql-number">1</span> <span class="sql-keyword">RETURNING</span> id;
+<span class="sql-comment">-- Giả sử trả về kitchen_order_id = 1</span>
+
+<span class="sql-comment">-- Bước 2: Thêm món vào phiếu bếp</span>
+<span class="sql-keyword">INSERT INTO</span> kitchen_order_items (kitchen_order_id, product_id, item_name, quantity)
+<span class="sql-keyword">SELECT</span> <span class="sql-number">1</span>, oi.product_id, p.name, oi.quantity
+<span class="sql-keyword">FROM</span> order_items oi <span class="sql-keyword">JOIN</span> products p <span class="sql-keyword">ON</span> oi.product_id <span class="sql-operator">=</span> p.id
+<span class="sql-keyword">WHERE</span> oi.order_id <span class="sql-operator">=</span> <span class="sql-number">1</span> <span class="sql-keyword">AND</span> oi.status <span class="sql-operator">=</span> <span class="sql-string">'pending'</span>;
+
+<span class="sql-comment">-- Bước 3: Bếp xem các phiếu đang chờ (dùng STRING_AGG)</span>
+<span class="sql-keyword">SELECT</span> 
+    ko.*, 
+    <span class="sql-function">STRING_AGG</span>(koi.item_name <span class="sql-operator">||</span> <span class="sql-string">' x'</span> <span class="sql-operator">||</span> koi.quantity, <span class="sql-string">', '</span>) <span class="sql-keyword">as</span> items
+<span class="sql-keyword">FROM</span> kitchen_orders ko
+<span class="sql-keyword">LEFT JOIN</span> kitchen_order_items koi <span class="sql-keyword">ON</span> ko.id <span class="sql-operator">=</span> koi.kitchen_order_id
+<span class="sql-keyword">WHERE</span> ko.status <span class="sql-keyword">IN</span> (<span class="sql-string">'approved'</span>, <span class="sql-string">'preparing'</span>)
+<span class="sql-keyword">GROUP BY</span> ko.id;
+</code></pre>
+
+            <h4>3. Thanh toán (Cashier)</h4>
+            <pre><code><span class="sql-comment">-- Bước 1: Hoàn tất thanh toán cho Order 1</span>
+<span class="sql-keyword">UPDATE</span> orders 
+<span class="sql-keyword">SET</span> status <span class="sql-operator">=</span> <span class="sql-string">'completed'</span>,
+    payment_status <span class="sql-operator">=</span> <span class="sql-string">'paid'</span>,
+    payment_method <span class="sql-operator">=</span> <span class="sql-string">'card'</span>
+<span class="sql-keyword">WHERE</span> id <span class="sql-operator">=</span> <span class="sql-number">1</span>
+<span class="sql-keyword">RETURNING</span> table_id; <span class="sql-comment">-- Lấy table_id (ví dụ 1) để giải phóng bàn</span>
+
+<span class="sql-comment">-- Bước 2: Giải phóng bàn</span>
+<span class="sql-keyword">UPDATE</span> tables <span class="sql-keyword">SET</span> status <span class="sql-operator">=</span> <span class="sql-string">'available'</span> <span class="sql-keyword">WHERE</span> id <span class="sql-operator">=</span> <span class="sql-number">1</span>;
+</code></pre>
+
+            <h3>4.2. Báo cáo Thống kê (Manager)</h3>
+
+            <h4>1. Báo cáo Doanh thu theo Tháng</h4>
+            <pre><code><span class="sql-comment">-- Dùng EXTRACT để lấy Năm và Tháng</span>
+<span class="sql-keyword">SELECT</span> 
+    <span class="sql-function">EXTRACT</span>(<span class="sql-keyword">YEAR FROM</span> created_at) <span class="sql-keyword">as</span> year,
+    <span class="sql-function">EXTRACT</span>(<span class="sql-keyword">MONTH FROM</span> created_at) <span class="sql-keyword">as</span> month,
+    <span class="sql-function">COUNT</span>(*) <span class="sql-keyword">as</span> total_orders,
+    <span class="sql-function">SUM</span>(total_amount) <span class="sql-keyword">as</span> total_revenue
+<span class="sql-keyword">FROM</span> orders
+<span class="sql-keyword">WHERE</span> payment_status <span class="sql-operator">=</span> <span class="sql-string">'paid'</span>
+<span class="sql-keyword">GROUP BY</span> <span class="sql-number">1</span>, <span class="sql-number">2</span> <span class="sql-comment">-- GOM NHÓM THEO SỐ THỨ TỰ CỘT</span>
+<span class="sql-keyword">ORDER BY</span> year <span class="sql-keyword">DESC</span>, month <span class="sql-keyword">DESC</span>;
+</code></pre>
+
+            <h4>2. Top 10 Món ăn Bán chạy nhất</h4>
+            <pre><code><span class="sql-keyword">SELECT</span> 
+    p.name,
+    p.price,
+    <span class="sql-function">SUM</span>(oi.quantity) <span class="sql-keyword">as</span> times_ordered,
+    <span class="sql-function">SUM</span>(oi.total_price) <span class="sql-keyword">as</span> total_revenue
+<span class="sql-keyword">FROM</span> order_items oi
+<span class="sql-keyword">JOIN</span> products p <span class="sql-keyword">ON</span> oi.product_id <span class="sql-operator">=</span> p.id
+<span class="sql-keyword">GROUP BY</span> p.id, p.name, p.price
+<span class="sql-keyword">ORDER BY</span> times_ordered <span class="sql-keyword">DESC</span>
+<span class="sql-keyword">LIMIT</span> <span class="sql-number">10</span>;
+</code></pre>
+
+            <h4>3. Giờ cao điểm trong ngày (Hôm nay)</h4>
+            <pre><code><span class="sql-comment">-- Dùng EXTRACT(HOUR) và CURRENT_DATE</span>
+<span class="sql-keyword">SELECT</span> 
+    <span class="sql-function">EXTRACT</span>(<span class="sql-keyword">HOUR FROM</span> created_at) <span class="sql-keyword">as</span> hour,
+    <span class="sql-function">COUNT</span>(*) <span class="sql-keyword">as</span> total_orders,
+    <span class="sql-function">SUM</span>(total_amount) <span class="sql-keyword">as</span> total_revenue
+<span class="sql-keyword">FROM</span> orders
+<span class="sql-keyword">WHERE</span> <span class="sql-function">DATE</span>(created_at) <span class="sql-operator">=</span> <span class="sql-keyword">CURRENT_DATE</span>
+<span class="sql-keyword">GROUP BY</span> <span class="sql-number">1</span>
+<span class="sql-keyword">ORDER BY</span> hour;
+</code></pre>
+
+            <h4>4. Hiệu suất Nhân viên Phục vụ</h4>
+            <pre><code><span class="sql-keyword">SELECT</span> 
+    u.full_name,
+    <span class="sql-function">COUNT</span>(o.id) <span class="sql-keyword">as</span> total_orders_handled,
+    <span class="sql-function">SUM</span>(o.total_amount) <span class="sql-keyword">as</span> total_sales_generated
+<span class="sql-keyword">FROM</span> users u
+<span class="sql-keyword">JOIN</span> orders o <span class="sql-keyword">ON</span> u.id <span class="sql-operator">=</span> o.user_id
+<span class="sql-keyword">WHERE</span> u.role <span class="sql-operator">=</span> <span class="sql-string">'waiter'</span>
+<span class="sql-keyword">GROUP BY</span> u.id, u.full_name
+<span class="sql-keyword">ORDER BY</span> total_sales_generated <span class="sql-keyword">DESC</span>;
+</code></pre>
+        </section>
+
+        <section id="ket-luan">
+            <h2>Chương 5: Kết luận và Hướng phát triển</h2>
+
+            <h3>5.1. Kết quả đạt được</h3>
+            <ul>
+                <li>Đã phân tích, thiết kế và triển khai thành công CSDL Quản lý Nhà hàng trên hệ quản trị PostgreSQL.</li>
+                <li>CSDL đáp ứng đầy đủ các nghiệp vụ cốt lõi: quản lý bàn, thực đơn, gọi món, thanh toán và điều phối bếp.</li>
+                <li>Đã vận dụng các tính năng nâng cao của PostgreSQL như Functions (PL/pgSQL) và Triggers để tự động hóa các quy trình nghiệp vụ phức tạp (tính tổng tiền).</li>
+                <li>Cấu trúc CSDL sẵn sàng cho việc kết nối với ứng dụng (Application Layer).</li>
+            </ul>
+
+            <h3>5.2. Hạn chế</h3>
+            <ul>
+                <li><strong>Dư thừa dữ liệu:</strong> Thiết kế với <code>kitchen_orders</code> và <code>kitchen_order_items</code> sao chép dữ liệu, làm tăng dung lượng và có thể gây phức tạp khi cập nhật (khách đổi món).</li>
+                <li><strong>Chưa tối ưu:</strong> Nhiều câu lệnh báo cáo phức tạp (như "Giờ cao điểm") phải chạy trực tiếp trên bảng <code>orders</code>, có thể làm chậm hệ thống khi dữ liệu lớn.</li>
+                <li><strong>Thiếu nghiệp vụ:</strong> Chưa xử lý các nghiệp vụ nâng cao như quản lý kho, gộp/tách bàn, đặt bàn (reservation).</li>
+            </ul>
+
+            <h3>5.3. Hướng phát triển</h3>
+            <ul>
+                <li><strong>Tối ưu CSDL (Phương án 1):</strong> Cân nhắc loại bỏ 2 bảng bếp. Thay vào đó, thêm một cột <code>kitchen_status</code> trực tiếp vào bảng <code>order_items</code> để chuẩn hóa CSDL.</li>
+                <li><strong>Sử dụng Views:</strong> Xây dựng các <code>VIEW</code> (Khung nhìn) cho các báo cáo phức tạp (ví dụ: <code>view_daily_revenue</code>) để tăng tốc độ truy vấn.</li>
+                <li><strong>Mở rộng nghiệp vụ:</strong> Phát triển thêm module quản lý kho (inventory), tự động trừ nguyên vật liệu.</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>Báo cáo Đồ án Hệ quản trị CSDL PostgreSQL | [Tên của bạn] | [Tên trường/lớp] | 2025</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.danbainoso.client.ui.ChatController"
+            stylesheets="@../../css/style.css"
+            styleClass="main-background">
+
+    <center>
+        <SplitPane dividerPositions="0.28" styleClass="messenger-split-pane">
+
+            <VBox styleClass="sidebar-container">
+
+                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="sidebar-header">
+                    <HBox alignment="CENTER" spacing="10" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                        <Circle radius="18" fill="#0084FF"/>
+                        <VBox HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                            <Label fx:id="currentUserLabel" text="User" style="-fx-font-weight: bold; -fx-font-size: 14;" maxWidth="Infinity"/>
+                            <Label fx:id="statusLabel" text="Online" style="-fx-font-size: 11; -fx-text-fill: #65676B;" maxWidth="Infinity"/>
+                        </VBox>
+                    </HBox>
+
+                    <Region HBox.hgrow="NEVER"/>
+
+                    <Button fx:id="friendRequestsButton" text="👤+" onAction="#handleFriendRequests" styleClass="icon-button-gray" minWidth="-Infinity" prefWidth="36" maxWidth="36">
+                        <tooltip><Tooltip text="Friend Requests"/></tooltip>
+                    </Button>
+                    
+                    <Button fx:id="logoutButton" text="⚙" onAction="#handleLogout" styleClass="icon-button-gray" minWidth="-Infinity" prefWidth="36" maxWidth="36">
+                        <tooltip><Tooltip text="Settings"/></tooltip>
+                    </Button>
+                </HBox>
+
+                <VBox style="-fx-padding: 0 15 10 15;">
+                    <TextField fx:id="searchField" promptText="Search Messenger" styleClass="search-bar"/>
+                </VBox>
+
+                <StackPane VBox.vgrow="ALWAYS">
+                    <TabPane fx:id="mainTabPane" tabClosingPolicy="UNAVAILABLE" styleClass="minimal-tab-pane">
+
+                        <Tab text="Chats">
+                            <VBox style="-fx-background-color: white;">
+                                <HBox spacing="8" style="-fx-padding: 12 15;">
+                                    <ToggleButton fx:id="friendsTabButton" text="Friends" selected="true" onAction="#handleFriendsTab" styleClass="pill-button" minWidth="-Infinity" maxWidth="Infinity"/>
+                                    <ToggleButton fx:id="allUsersTabButton" text="All Users" onAction="#handleAllUsersTab" styleClass="pill-button" minWidth="-Infinity" maxWidth="Infinity"/>
+                                </HBox>
+
+                                <ListView fx:id="userListView" VBox.vgrow="ALWAYS" styleClass="messenger-list-view"/>
+                            </VBox>
+                        </Tab>
+
+                        <Tab text="Groups">
+                            <VBox style="-fx-background-color: white;">
+                                <VBox style="-fx-padding: 10 15;">
+                                    <TextField fx:id="groupSearchField" promptText="Search groups..." styleClass="search-bar"/>
+                                </VBox>
+                                <ListView fx:id="groupListView" VBox.vgrow="ALWAYS" styleClass="messenger-list-view"/>
+                            </VBox>
+                        </Tab>
+                    </TabPane>
+                </StackPane>
+
+                <HBox style="-fx-padding: 5; -fx-border-color: #eee; -fx-border-width: 1 0 0 0;">
+                    <Label fx:id="bottomStatusLabel" text="Ready" style="-fx-font-size: 10; -fx-text-fill: #999;"/>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label fx:id="unreadCountLabel" text="" style="-fx-font-size: 10; -fx-text-fill: #999;"/>
+                </HBox>
+            </VBox>
+
+            <VBox style="-fx-background-color: white;">
+
+                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="chat-header">
+                    <VBox>
+                        <Label fx:id="chatWithLabel" text="Select a chat" styleClass="chat-title"/>
+                        <Label fx:id="chatStatusLabel" text="" styleClass="chat-subtitle"/>
+                        <Label fx:id="typingStatusLabel" text="is typing..." visible="false" styleClass="typing-text"/>
+                    </VBox>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <HBox spacing="12" alignment="CENTER_RIGHT">
+                        <Button fx:id="videoCallButton" text="📹" onAction="#handleVideoCall" disable="true" visible="false" styleClass="action-icon-button"/>
+                        <Button fx:id="addFriendChatButton" text="Add Friend" onAction="#handleAddFriendInChat" visible="false" styleClass="text-button"/>
+                        <Button fx:id="removeFriendButton" text="Remove Friend" onAction="#handleRemoveFriend" visible="false" styleClass="text-button-danger"/>
+                        <Button fx:id="blockChatButton" text="Block" onAction="#handleBlockUser" visible="false" styleClass="text-button-danger"/>
+                        <Button fx:id="unblockChatButton" text="Unblock" onAction="#handleUnblockUserInChat" visible="false" styleClass="text-button"/>
+                    </HBox>
+                </HBox>
+
+                <StackPane VBox.vgrow="ALWAYS">
+                    <ScrollPane fx:id="messageScrollPane" fitToWidth="true" styleClass="message-scroll-pane">
+                        <VBox fx:id="messageContainer" spacing="5" style="-fx-padding: 15; -fx-background-color: white;"/>
+                    </ScrollPane>
+                    
+                    <!-- Welcome/Empty State -->
+                    <VBox fx:id="emptyStateView" alignment="CENTER" spacing="20" style="-fx-background-color: white;">
+                        <Label text="💬" style="-fx-font-size: 64;"/>
+                        <VBox alignment="CENTER" spacing="8">
+                            <Label text="DanBaiNoSo Chat" style="-fx-font-size: 24; -fx-font-weight: bold; -fx-text-fill: #050505;"/>
+                            <Label text="Select a conversation to start chatting" style="-fx-font-size: 14; -fx-text-fill: #65676B;"/>
+                        </VBox>
+                    </VBox>
+                </StackPane>
+
+                <HBox alignment="BOTTOM_CENTER" spacing="10" styleClass="chat-input-container">
+                    <Button fx:id="fileButton" text="📎" onAction="#handleSendFile" disable="true" styleClass="icon-button-transparent" minWidth="-Infinity" prefWidth="36" maxWidth="36"/>
+
+                    <VBox HBox.hgrow="ALWAYS" styleClass="input-wrapper">
+                        <TextArea fx:id="messageInput" promptText="Type a message..." wrapText="true" prefRowCount="1" styleClass="styled-text-area"/>
+                    </VBox>
+
+                    <Button fx:id="sendButton" text="➤" onAction="#handleSendMessage" disable="true" styleClass="send-button" minWidth="-Infinity" prefWidth="36" maxWidth="36"/>
+                </HBox>
+            </VBox>
+        </SplitPane>
+    </center>
+</BorderPane>

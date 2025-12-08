@@ -1,0 +1,126 @@
+2025-11-13 09:07:59 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Server v1.0.0
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Testing database connection...
+2025-11-13 09:08:00 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-13 09:08:00 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@48c76607
+2025-11-13 09:08:00 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection pool initialized successfully.
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection test: SUCCESS
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database connection successful
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Creating RMI registry on port 1099...
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Chat Service...
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatServiceImpl initialized
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ChatService bound to registry
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Video Service...
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoServiceImpl initialized
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - VideoService bound to registry
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing Group Service...
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupServiceImpl initialized
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - GroupService bound to registry
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Initializing File Service...
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileServiceImpl initialized. Upload dir: D:\javavip\danbainoso\uploads
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - FileService bound to registry
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Starting WebSocket Server...
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server initialized on port 8887
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Server started on port 8887
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Server is running!
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Host: localhost
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - RMI Port: 1099
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket Port: 8887
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Database: jdbc:mysql://localhost:3306/chatapp_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Services: Chat, Video, Group, File
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - ===========================================
+2025-11-13 09:08:00 [main] INFO  o.e.danbainoso.utils.LoggerUtil - Press Ctrl+C to stop the server
+2025-11-13 09:08:00 [WebSocketSelector-47] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket server started successfully on port 8887
+2025-11-13 09:08:11 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-13 09:08:11 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-13 09:08:11 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-13 09:08:12 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-13 09:08:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Starting DanBaiNoSo Chat Client v1.0.0
+2025-11-13 09:08:17 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Connecting to RMI server at localhost:1099
+2025-11-13 09:08:17 [Thread-3] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully connected to server
+2025-11-13 09:08:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client started successfully
+2025-11-13 09:08:23 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: hien
+2025-11-13 09:08:23 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: hien
+2025-11-13 09:08:23 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: hien
+2025-11-13 09:08:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: hien
+2025-11-13 09:08:23 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-13 09:08:24 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-13 09:08:24 [WebSocketWorker-39] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64993
+2025-11-13 09:08:24 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-13 09:08:24 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 7
+2025-11-13 09:08:24 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-13 09:08:24 [WebSocketWorker-39] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 registered to WebSocket
+2025-11-13 09:08:24 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-13 09:08:34 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Login attempt for user: khanh
+2025-11-13 09:08:34 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in successfully: khanh
+2025-11-13 09:08:34 [Thread-6] INFO  o.e.danbainoso.utils.LoggerUtil - User logged in: khanh
+2025-11-13 09:08:34 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Login successful for user: khanh
+2025-11-13 09:08:34 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - NotificationManager initialized
+2025-11-13 09:08:35 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-13 09:08:35 [WebSocketWorker-40] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:64998
+2025-11-13 09:08:35 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-13 09:08:35 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 6
+2025-11-13 09:08:35 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-13 09:08:35 [WebSocketWorker-40] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 registered to WebSocket
+2025-11-13 09:08:35 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-13 09:08:54 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message saved: 17
+2025-11-13 09:08:54 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message sent from user 7 to user 6
+2025-11-13 09:08:54 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Pushed message notification to user 6
+2025-11-13 09:08:54 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - New message from hiền: hi
+2025-11-13 09:08:54 [JavaFX Application Thread] WARN  o.e.danbainoso.utils.LoggerUtil - Primary stage not set, cannot show popup
+2025-11-13 09:09:03 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message saved: 18
+2025-11-13 09:09:03 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Message sent from user 6 to user 7
+2025-11-13 09:09:03 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Pushed message notification to user 7
+2025-11-13 09:09:03 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - New message from khánh: noi
+2025-11-13 09:09:03 [JavaFX Application Thread] WARN  o.e.danbainoso.utils.LoggerUtil - Primary stage not set, cannot show popup
+2025-11-13 09:09:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-13 09:09:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-13 09:09:15 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Insert affected rows: 1
+2025-11-13 09:09:15 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 6 to user 7 with status PENDING
+2025-11-13 09:09:15 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Verified call 8 in DB with status: pending
+2025-11-13 09:09:15 [Thread-46] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 8
+2025-11-13 09:09:15 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-13 09:09:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - MediaHandler initialized
+2025-11-13 09:09:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to VideoService
+2025-11-13 09:09:17 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Insert affected rows: 1
+2025-11-13 09:09:17 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: VIDEO from user 7 to user 6 with status PENDING
+2025-11-13 09:09:17 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Verified call 9 in DB with status: pending
+2025-11-13 09:09:17 [Thread-51] INFO  o.e.danbainoso.utils.LoggerUtil - Call initiated: 9
+2025-11-13 09:09:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video capture started
+2025-11-13 09:09:17 [Thread-46] INFO  o.e.danbainoso.utils.LoggerUtil - Attempting to accept call 8
+2025-11-13 09:09:17 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call 8 accepted
+2025-11-13 09:09:17 [Thread-46] INFO  o.e.danbainoso.utils.LoggerUtil - Accept call result: true
+2025-11-13 09:09:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming started
+2025-11-13 09:09:17 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Call started with hien
+2025-11-13 09:09:19 [Thread-51] INFO  o.e.danbainoso.utils.LoggerUtil - Attempting to accept call 9
+2025-11-13 09:09:19 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - Call 9 accepted
+2025-11-13 09:09:19 [Thread-51] INFO  o.e.danbainoso.utils.LoggerUtil - Accept call result: true
+2025-11-13 09:09:19 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Video streaming started
+2025-11-13 09:09:19 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Call started with khanh
+2025-11-13 09:09:34 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: 
+2025-11-13 09:09:34 [WebSocketSelector-47] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:64993
+2025-11-13 09:09:34 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to GroupService
+2025-11-13 09:09:42 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket client initialized
+2025-11-13 09:09:42 [WebSocketWorker-41] INFO  o.e.danbainoso.utils.LoggerUtil - New WebSocket connection: /127.0.0.1:65011
+2025-11-13 09:09:42 [WebSocketConnectReadThread-119] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection opened
+2025-11-13 09:09:42 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Sent registration request for user 7
+2025-11-13 09:09:42 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to WebSocket server
+2025-11-13 09:09:42 [WebSocketWorker-41] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 registered to WebSocket
+2025-11-13 09:09:42 [WebSocketConnectReadThread-119] INFO  o.e.danbainoso.utils.LoggerUtil - Successfully registered to WebSocket server
+2025-11-13 09:09:46 [WebSocketSelector-47] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:65011
+2025-11-13 09:09:46 [WebSocketConnectReadThread-119] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: 
+2025-11-13 09:09:46 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Connected to GroupService
+2025-11-13 09:09:49 [RMI TCP Connection(4)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 7 logged out
+2025-11-13 09:09:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-13 09:09:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Chat window closed
+2025-11-13 09:09:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-13 09:09:49 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
+2025-11-13 09:09:51 [WebSocketSelector-47] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: /127.0.0.1:64998
+2025-11-13 09:09:51 [WebSocketConnectReadThread-48] INFO  o.e.danbainoso.utils.LoggerUtil - WebSocket connection closed: 
+2025-11-13 09:09:51 [RMI TCP Connection(6)-192.168.75.1] INFO  o.e.danbainoso.utils.LoggerUtil - User 6 logged out
+2025-11-13 09:09:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - User logged out
+2025-11-13 09:09:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client shutting down...
+2025-11-13 09:09:51 [JavaFX Application Thread] INFO  o.e.danbainoso.utils.LoggerUtil - Client stopped
