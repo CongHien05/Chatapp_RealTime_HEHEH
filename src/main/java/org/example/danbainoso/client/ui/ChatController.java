@@ -77,6 +77,8 @@ public class ChatController {
     private WebSocketClient webSocketClient;
     private CallNotificationHandler callHandler;
     private NotificationManager notificationManager;
+    private boolean isUserScrolling = false;
+    private double lastScrollPosition = 1.0;
 
     private static final DateTimeFormatter DATE_FORMATTER =
             DateTimeFormatter.ofPattern("dd/MM/yyyy");
@@ -121,6 +123,16 @@ public class ChatController {
             LoggerUtil.error("No user logged in!");
             return;
         }
+        messageScrollPane.vvalueProperty().addListener((obs, oldVal, newVal) -> {
+            // User is scrolling up (away from bottom)
+            if (newVal.doubleValue() < 0.95) {
+                isUserScrolling = true;
+            } else {
+                // User scrolled back to bottom
+                isUserScrolling = false;
+            }
+            lastScrollPosition = newVal.doubleValue();
+        });
 
         // Set current user info
         currentUserLabel.setText(currentUser.getFullName());
@@ -389,9 +401,8 @@ public class ChatController {
 
         VBox bubble = new VBox(8);
         bubble.setPadding(new Insets(12, 15, 12, 15));
-        bubble.setMaxWidth(350);
-        
-        // Use CSS classes
+        bubble.setMaxWidth(400);
+
         bubble.getStyleClass().addAll("message-bubble", "message-bubble-shadow");
         if (isSentByMe) {
             bubble.getStyleClass().add("message-bubble-sent");
@@ -399,6 +410,173 @@ public class ChatController {
             bubble.getStyleClass().add("message-bubble-received");
         }
 
+        // ⭐ CHECK IF FILE IS IMAGE
+        String fileName = fileTransfer.getFileName().toLowerCase();
+        boolean isImage = fileName.endsWith(".jpg") || fileName.endsWith(".jpeg") ||
+                fileName.endsWith(".png") || fileName.endsWith(".gif") ||
+                fileName.endsWith(".bmp") || fileName.endsWith(".webp");
+
+        if (isImage) {
+            // ⭐ DISPLAY IMAGE DIRECTLY
+            addImagePreview(bubble, fileTransfer, isSentByMe);
+        } else {
+            // Display as file download
+            addFileDownload(bubble, fileTransfer, isSentByMe);
+        }
+
+        // Timestamp
+        String timeStr = fileTransfer.getUploadedAt() != null ?
+                fileTransfer.getUploadedAt().toLocalDateTime().format(TIME_FORMATTER) : "Now";
+        Label timeLabel = new Label(timeStr);
+        timeLabel.setStyle(isSentByMe ?
+                "-fx-text-fill: #E3F2FD; -fx-font-size: 10;" :
+                "-fx-text-fill: #666; -fx-font-size: 10;");
+        bubble.getChildren().add(timeLabel);
+
+        messageBox.getChildren().add(bubble);
+        messageContainer.getChildren().add(messageBox);
+    }
+
+    private void addImagePreview(VBox bubble, FileTransfer fileTransfer, boolean isSentByMe) {
+        // Filename label
+        Label fileNameLabel = new Label("📷 " + fileTransfer.getFileName());
+        fileNameLabel.setWrapText(true);
+        fileNameLabel.setStyle(isSentByMe ?
+                "-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 12;" :
+                "-fx-text-fill: black; -fx-font-weight: bold; -fx-font-size: 12;");
+        bubble.getChildren().add(fileNameLabel);
+
+        // Image container with loading state
+        VBox imageContainer = new VBox(5);
+        imageContainer.setAlignment(Pos.CENTER);
+        imageContainer.setStyle(
+                "-fx-background-color: rgba(0,0,0,0.05);" +
+                        "-fx-background-radius: 8;" +
+                        "-fx-padding: 10;"
+        );
+
+        Label loadingLabel = new Label("Loading image...");
+        loadingLabel.setStyle("-fx-text-fill: #666; -fx-font-size: 11;");
+        imageContainer.getChildren().add(loadingLabel);
+
+        bubble.getChildren().add(imageContainer);
+
+        // Download image in background
+        new Thread(() -> {
+            try {
+                // Create temp file
+                File tempFile = File.createTempFile("chat_img_", fileTransfer.getFileName());
+                tempFile.deleteOnExit();
+
+                // Download image
+                boolean success = clientRMI.downloadFile(
+                        fileTransfer.getFileId(),
+                        tempFile,
+                        (current, total, progress) -> {
+                            Platform.runLater(() -> {
+                                loadingLabel.setText(String.format("Loading... %d%%", (int)(progress * 100)));
+                            });
+                        }
+                );
+
+                if (success && tempFile.exists()) {
+                    Platform.runLater(() -> {
+                        try {
+                            // Load image
+                            javafx.scene.image.Image image = new javafx.scene.image.Image(
+                                    tempFile.toURI().toString(),
+                                    300, // max width
+                                    300, // max height
+                                    true, // preserve ratio
+                                    true  // smooth
+                            );
+
+                            javafx.scene.image.ImageView imageView = new javafx.scene.image.ImageView(image);
+                            imageView.setPreserveRatio(true);
+                            imageView.setSmooth(true);
+                            imageView.setStyle(
+                                    "-fx-background-radius: 8;" +
+                                            "-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);" +
+                                            "-fx-cursor: hand;"
+                            );
+
+                            // Click to view full size
+                            imageView.setOnMouseClicked(event -> {
+                                showImageFullScreen(tempFile);
+                            });
+
+                            // Replace loading with image
+                            imageContainer.getChildren().clear();
+                            imageContainer.getChildren().add(imageView);
+                            imageContainer.setStyle(
+                                    "-fx-background-color: transparent;" +
+                                            "-fx-padding: 5;"
+                            );
+
+                            // Add download button below image
+                            Button downloadBtn = new Button("⬇ Save");
+                            downloadBtn.setStyle(
+                                    "-fx-background-color: " + (isSentByMe ? "#1976D2" : "#4CAF50") + ";" +
+                                            "-fx-text-fill: white;" +
+                                            "-fx-font-size: 10;" +
+                                            "-fx-padding: 4 12;" +
+                                            "-fx-background-radius: 10;" +
+                                            "-fx-cursor: hand;"
+                            );
+                            downloadBtn.setOnAction(e -> downloadFile(fileTransfer));
+                            bubble.getChildren().add(bubble.getChildren().size() - 1, downloadBtn); // Add before timestamp
+
+                        } catch (Exception e) {
+                            LoggerUtil.error("Error displaying image", e);
+                            loadingLabel.setText("❌ Failed to load image");
+                        }
+                    });
+                } else {
+                    Platform.runLater(() -> {
+                        loadingLabel.setText("❌ Failed to download image");
+                    });
+                }
+
+            } catch (Exception e) {
+                LoggerUtil.error("Error loading image preview", e);
+                Platform.runLater(() -> {
+                    loadingLabel.setText("❌ Error loading image");
+                });
+            }
+        }).start();
+    }
+
+    // 6. ⭐ NEW METHOD: Show full screen image
+    private void showImageFullScreen(File imageFile) {
+        try {
+            Stage imageStage = new Stage();
+            imageStage.setTitle("Image Viewer");
+            imageStage.initModality(Modality.NONE);
+
+            javafx.scene.image.Image image = new javafx.scene.image.Image(
+                    imageFile.toURI().toString()
+            );
+
+            javafx.scene.image.ImageView imageView = new javafx.scene.image.ImageView(image);
+            imageView.setPreserveRatio(true);
+
+            ScrollPane scrollPane = new ScrollPane(imageView);
+            scrollPane.setStyle("-fx-background: #000000;");
+            scrollPane.setFitToWidth(true);
+            scrollPane.setFitToHeight(true);
+
+            // Close on click
+            scrollPane.setOnMouseClicked(e -> imageStage.close());
+
+            Scene scene = new Scene(scrollPane, 800, 600);
+            imageStage.setScene(scene);
+            imageStage.show();
+
+        } catch (Exception e) {
+            LoggerUtil.error("Error showing full screen image", e);
+        }
+    }
+    private void addFileDownload(VBox bubble, FileTransfer fileTransfer, boolean isSentByMe) {
         // File header with icon
         HBox fileHeader = new HBox(10);
         fileHeader.setAlignment(Pos.CENTER_LEFT);
@@ -421,35 +599,19 @@ public class ChatController {
         fileInfo.getChildren().addAll(fileNameLabel, fileSizeLabel);
         fileHeader.getChildren().addAll(fileIcon, fileInfo);
 
-        // Download button (only show for received files)
-        if (!isSentByMe) {
-            Button downloadBtn = new Button("⬇ Download");
-            downloadBtn.setStyle(
-                    "-fx-background-color: #4CAF50; " +
-                            "-fx-text-fill: white; " +
-                            "-fx-font-size: 11; " +
-                            "-fx-padding: 5 15; " +
-                            "-fx-background-radius: 10; " +
-                            "-fx-cursor: hand;"
-            );
-            downloadBtn.setOnAction(e -> downloadFile(fileTransfer));
-            bubble.getChildren().addAll(fileHeader, downloadBtn);
-        } else {
-            bubble.getChildren().add(fileHeader);
-        }
+        // Download button
+        Button downloadBtn = new Button("⬇ Download");
+        downloadBtn.setStyle(
+                "-fx-background-color: #4CAF50; " +
+                        "-fx-text-fill: white; " +
+                        "-fx-font-size: 11; " +
+                        "-fx-padding: 5 15; " +
+                        "-fx-background-radius: 10; " +
+                        "-fx-cursor: hand;"
+        );
+        downloadBtn.setOnAction(e -> downloadFile(fileTransfer));
 
-        // Timestamp
-        String timeStr = fileTransfer.getUploadedAt() != null ?
-                fileTransfer.getUploadedAt().toLocalDateTime().format(TIME_FORMATTER) : "Now";
-        Label timeLabel = new Label(timeStr);
-        timeLabel.setStyle(isSentByMe ?
-                "-fx-text-fill: #E3F2FD; -fx-font-size: 10;" :
-                "-fx-text-fill: #666; -fx-font-size: 10;");
-        bubble.getChildren().add(timeLabel);
-
-        messageBox.getChildren().add(bubble);
-        messageContainer.getChildren().add(messageBox);
-        scrollToBottom();
+        bubble.getChildren().addAll(fileHeader, downloadBtn);
     }
 
     private void downloadFile(FileTransfer fileTransfer) {
@@ -1024,28 +1186,26 @@ public class ChatController {
             // Check block status
             boolean iBlockedThem = clientRMI.isBlocked(currentUser.getUserId(), selectedUser.getUserId());
             boolean theyBlockedMe = clientRMI.isBlocked(selectedUser.getUserId(), currentUser.getUserId());
-            
-            // 1. Lấy dữ liệu từ server
+
+            // Lấy dữ liệu từ server
             List<Message> messages = clientRMI.getMessages(selectedUser.getUserId(), 50);
             List<FileTransfer> files = clientRMI.getFilesBetweenUsers(selectedUser.getUserId(), 50);
 
             Platform.runLater(() -> {
-                // 2. LƯU TRẠNG THÁI SCROLL TRƯỚC KHI XÓA
-                // Vvalue = 1.0 là ở đáy. Ta dùng ngưỡng 0.9 để xem người dùng có đang ở gần đáy không.
-                double currentVValue = messageScrollPane.getVvalue();
-                boolean isAtBottom = currentVValue >= 0.9 || messageContainer.getChildren().isEmpty();
+                // ⭐ LƯU SCROLL STATE - chỉ auto-scroll nếu đang ở đáy
+                boolean shouldAutoScroll = !isUserScrolling && lastScrollPosition >= 0.95;
 
                 // Xóa danh sách cũ
                 messageContainer.getChildren().clear();
-                
-                // Show block warning at the top if blocked
+
+                // Show block warning
                 if (iBlockedThem) {
                     addBlockWarning("You have blocked " + selectedUser.getFullName() + ". Unblock to send messages.");
                 } else if (theyBlockedMe) {
                     addBlockWarning(selectedUser.getFullName() + " has blocked you. You cannot send messages.");
                 }
 
-                // 3. GỘP VÀ SẮP XẾP TIN NHẮN + FILE
+                // Gộp và sắp xếp timeline
                 List<TimelineItem> timeline = new ArrayList<>();
                 for (Message msg : messages) {
                     timeline.add(new TimelineItem(msg.getCreatedAt(), msg, null));
@@ -1053,18 +1213,14 @@ public class ChatController {
                 for (FileTransfer file : files) {
                     timeline.add(new TimelineItem(file.getUploadedAt(), null, file));
                 }
-                // Sắp xếp tăng dần theo thời gian
                 timeline.sort(Comparator.comparing(item -> item.timestamp));
 
-                // 4. DUYỆT VÀ VẼ GIAO DIỆN
+                // Vẽ giao diện
                 LocalDate lastDate = null;
-
                 for (TimelineItem item : timeline) {
-                    // Lấy ngày của item hiện tại
                     LocalDateTime itemDateTime = item.timestamp.toLocalDateTime();
                     LocalDate itemDate = itemDateTime.toLocalDate();
 
-                    // [LOGIC MỚI] Kiểm tra nếu sang ngày mới thì thêm Date Label
                     if (lastDate == null || !itemDate.equals(lastDate)) {
                         addDateLabel(itemDate);
                         lastDate = itemDate;
@@ -1077,21 +1233,20 @@ public class ChatController {
                     }
                 }
 
-                // 5. [FIX LỖI RELOAD] KHÔI PHỤC VỊ TRÍ SCROLL
-                // Cần chạy layout() để JavaFX tính toán lại chiều cao trước khi set cuộn
+                // ⭐ KHÔI PHỤC SCROLL - chỉ scroll xuống nếu cần
                 messageContainer.applyCss();
                 messageContainer.layout();
 
-                if (isAtBottom) {
-                    // Nếu trước đó đang ở đáy, thì cuộn xuống đáy tiếp (để thấy tin mới)
+                if (shouldAutoScroll) {
                     scrollToBottom();
                 } else {
-                    // Nếu đang xem tin cũ, giữ nguyên vị trí thanh cuộn
-                    messageScrollPane.setVvalue(currentVValue);
+                    // Giữ nguyên vị trí scroll
+                    messageScrollPane.setVvalue(lastScrollPosition);
                 }
             });
         }).start();
     }
+
 
 
 
@@ -1870,8 +2025,6 @@ public class ChatController {
             @Override
             public void run() {
                 Platform.runLater(() -> {
-                    // Only refresh list if no user is selected to prevent selection jumping
-                    // Or refresh silently while preserving selection
                     if (selectedUser == null) {
                         // No selection, safe to refresh list
                         if (friendsTabButton.isSelected()) {
@@ -1881,18 +2034,18 @@ public class ChatController {
                         }
                         loadGroups();
                     } else {
-                        // User is selected, just update online status without clearing list
-                        updateUserStatusInList(selectedUser);
-                        // Silently refresh messages
-                        loadMessages();
+                        // ⭐ ONLY refresh if user is at bottom (not scrolling through history)
+                        if (!isUserScrolling) {
+                            updateUserStatusInList(selectedUser);
+                            loadMessages(); // Will preserve scroll position
+                        }
                     }
-                    
-                    // Update friend requests button
+
                     updateFriendRequestsButton();
                     updateUnreadCount();
                 });
             }
-        }, 3000, 3000); // Every 3 seconds
+        }, 3000, 3000);
     }
     
     @FXML
